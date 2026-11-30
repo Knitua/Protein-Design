@@ -1,0 +1,9 @@
+{
+  "url": "https://sabdab.opig.stats.ox.ac.uk/api/download/all-sd-h-summary",
+  "source": "SAbDab2, Oxford Protein Informatics Group, CC BY 4.0",
+  "retrieved": "2026-11-30",
+  "download_sha256": "0980a94f74157f5841b96f2b446dadc07d92c118d22ed54576cc330e61e75731",
+  "filter": "antigen_name contains epidermal growth factor receptor, EGFR or ERBB1; single heavy variable domain, no VL; deduplicate by VH; include EGFRvIII as a supplemental comparator",
+  "instances": 12,
+  "unique": 5
+}

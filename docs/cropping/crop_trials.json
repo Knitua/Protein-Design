@@ -1,0 +1,55 @@
+[
+  {
+    "start": 335,
+    "end": 535,
+    "archived_comparison": true,
+    "domain_candidate": false,
+    "footprint_retained": 27,
+    "footprint_total": 27,
+    "footprint_max_delta_A2": 0.0,
+    "footprint_max_site": 480,
+    "hotspot_max_delta_A2": 0.0,
+    "missing_CA": [],
+    "peptide_break_after": [],
+    "split_disulfides": [],
+    "split_secondary_structure": [
+      [
+        534,
+        536
+      ]
+    ],
+    "passed": false
+  },
+  {
+    "start": 334,
+    "end": 505,
+    "archived_comparison": false,
+    "domain_candidate": true,
+    "footprint_retained": 27,
+    "footprint_total": 27,
+    "footprint_max_delta_A2": 46.8924,
+    "footprint_max_site": 479,
+    "hotspot_max_delta_A2": 0.0,
+    "missing_CA": [],
+    "peptide_break_after": [],
+    "split_disulfides": [],
+    "split_secondary_structure": [],
+    "passed": false
+  },
+  {
+    "start": 334,
+    "end": 636,
+    "archived_comparison": false,
+    "domain_candidate": true,
+    "footprint_retained": 27,
+    "footprint_total": 27,
+    "footprint_max_delta_A2": 0.0,
+    "footprint_max_site": 480,
+    "hotspot_max_delta_A2": 0.0,
+    "missing_CA": [],
+    "peptide_break_after": [],
+    "split_disulfides": [],
+    "split_secondary_structure": [],
+    "passed": true
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "A": {
+    "name": "Fab 与 7D12 共同接触面",
+    "references": [
+      "6ARU_ASU",
+      "4KRL"
+    ],
+    "footprint": [
+      373,
+      374,
+      377,
+      408,
+      433,
+      442
+    ],
+    "candidate_hotspots": [
+      408,
+      442
+    ],
+    "seed_CA_distance_A": 6.739
+  },
+  "B": {
+    "name": "Matuzumab 接触面",
+    "references": [
+      "3C09"
+    ],
+    "footprint": [
+      454,
+      455,
+      457,
+      458,
+      460,
+      472,
+      473,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      490
+    ],
+    "candidate_hotspots": [
+      478,
+      484
+    ],
+    "seed_CA_distance_A": 9.103
+  }
+}

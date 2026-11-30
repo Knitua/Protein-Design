@@ -1,0 +1,105 @@
+{
+  "primary": "6ARU_ASU",
+  "uniprot_accession": "P00533",
+  "reference_length": 1210,
+  "observed": 609,
+  "atom_count": 4686,
+  "total_sasa_A2": 31868.96,
+  "glycan_delta_A2": 579.94,
+  "annotated_sites": 13,
+  "resolved_target_sites": [
+    352,
+    361,
+    413,
+    444
+  ],
+  "spatial": {
+    "primary": {
+      "observed": 609,
+      "reachable": 327
+    },
+    "context": {
+      "observed": 495,
+      "reachable": 183
+    }
+  },
+  "epitope_ids": [
+    "A",
+    "B"
+  ],
+  "parameters": {
+    "uniprot": "materials/P00533.json",
+    "references": {
+      "6ARU_ASU": {
+        "file": "aligned/6ARU_ASU_aligned.cif",
+        "target": "A"
+      },
+      "4KRL": {
+        "file": "aligned/4KRL_aligned.cif",
+        "target": "B"
+      },
+      "3C09": {
+        "file": "aligned/3C09_aligned.cif",
+        "target": "F"
+      }
+    },
+    "primary": "6ARU_ASU",
+    "spatial_context": {
+      "id": "1IVO_BA1",
+      "file": "references/1IVO.cif",
+      "assembly": "1",
+      "target": "A",
+      "protein_chains": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "probe_A": 1.4,
+    "samples": 480,
+    "spatial_probe_A": 12.0,
+    "grid_A": 1.0,
+    "exclusion_buffers_A": [
+      0,
+      2,
+      4
+    ],
+    "contact_threshold_A": 4.5,
+    "patches": [
+      {
+        "id": "A",
+        "name": "Fab 与 7D12 共同接触面",
+        "references": [
+          "6ARU_ASU",
+          "4KRL"
+        ]
+      },
+      {
+        "id": "B",
+        "name": "Matuzumab 接触面",
+        "references": [
+          "3C09"
+        ]
+      }
+    ],
+    "seed_pair_max_CA_A": 18.0
+  },
+  "versions": {
+    "biopython": "1.88",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "source_sha256": {
+    "materials/full_target.json": "10874e380f9ec08d8a995b1f1a153c32dda3307eedf85aa85d09d427966b45ec",
+    "materials/P00533.json": "c7d320b0eed723b77b2fe2e023a5ee4bf0265f8c9deeb03a249703ffbea443dc",
+    "references/1IVO.cif": "94f12100ac93956c99cec9d71d6662d80612cbe452b730069ad0f3b28ad01705",
+    "aligned/6ARU_ASU_aligned.cif": "12cc4de557b88e95691184f69ba215838020ebcb51950af8faebbbc96fb1e838",
+    "aligned/4KRL_aligned.cif": "0700560372aed2f84662623bd29538ec99eec7f479c4cb136c085c1e1cb9123a",
+    "aligned/3C09_aligned.cif": "68c8360fca5497a41fd6859f6f691d4e381692c30b18846d5fbf176288811e50",
+    "analysis/Epitope_6ARU_ASU.csv": "484bc1aca8682621299fa3573ecfe6e09b2cfb03ca7d613af38edba0ab511a2f",
+    "analysis/Epitope_4KRL.csv": "dfc31240e7a66993edc475126868b881477afb6dd38a0b539b0e6aeac7c8e68a",
+    "analysis/Epitope_3C09.csv": "70572c2e2f7169cb8bd455656e3efc56df1fe5cd9fd79e2f4b5cdf15b185595b",
+    "../02_target_selection/results/selection.json": "6c1bb84df2e4918fc7ab8c02c95c1f4bdd2ab10538addbb368fc11bea8dc4478"
+  }
+}

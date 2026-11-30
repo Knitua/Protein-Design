@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>EGFR · 靶点裁剪</title><link href="ui/style.css" rel="stylesheet"/><link href="ui/reference-interfaces.css" rel="stylesheet"/><script defer="" src="ui/3Dmol-min.js"></script><script defer="" src="ui/preparation-data.js"></script><script defer="" src="ui/app.js"></script><script defer="" src="ui/preparation.js"></script></head>
+<body><aside aria-label="项目侧栏" id="sidebar">
+<div class="side-brand"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><ellipse cx="12" cy="12" rx="5" ry="10" transform="rotate(43 12 12)"></ellipse><ellipse cx="12" cy="12" rx="5" ry="10" transform="rotate(-43 12 12)"></ellipse><circle cx="12" cy="12" fill="currentColor" r="1.4" stroke="none"></circle></svg><strong>Protein Design Workspace</strong><button aria-label="关闭导航" id="close-sidebar" type="button"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></svg></button></div>
+<nav aria-label="项目导航"><div class="workspace-block"><p class="group-name" lang="en">Workspace</p><a class="workspace-name" href="index.html#overview"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v1H7l-3 8"></path><path d="M3 7v11a1.5 1.5 0 0 0 1.5 1.5H18l3-9H7"></path></svg>EGFR Design</a></div>
+<p class="group-name" lang="en">Research</p><a class="overview-link" href="index.html#overview"><span>01</span>项目概览</a>
+<a class="overview-link" href="target-selection.html"><span>02</span>靶点选择</a><details class="ep-nav"><summary><span>03</span>表位分析</summary><a class="ep-child" data-en="Reference Complex Analysis" data-module="reference-complex" data-name="参考复合物" data-output="Reference Complexes" data-pending="false" data-purpose="确定已知抗体的结合区域" href="epitope-analysis.html#reference-complex"><span>03.1</span>参考复合物</a><a class="ep-child" data-en="Interface Contact Analysis" data-module="interface-contact" data-name="界面接触" data-output="Epitope CSV" data-pending="false" data-purpose="提取参考表位残基" href="epitope-analysis.html#interface-contact"><span>03.2</span>界面接触</a><a class="ep-child" data-en="Surface Accessibility Analysis" data-module="sasa" data-name="表面暴露与 SASA" data-output="SASA CSV" data-pending="false" data-purpose="判断残基和原子的表面暴露程度" href="epitope-analysis.html#sasa"><span>03.3</span>表面暴露与 SASA</a><a class="ep-child" data-en="Glycosylation Analysis" data-module="glycosylation" data-name="糖基化" data-output="Glycan CSV" data-pending="false" data-purpose="检查糖链可能遮挡的区域" href="glycosylation.html"><span>03.4</span>糖基化</a><a class="ep-child" data-en="Spatial Accessibility Analysis" data-module="spatial-accessibility" data-name="空间可及性" data-output="Accessibility CSV" data-pending="false" data-purpose="检查有坐标位点在不同结构环境中的外部可及性" href="spatial-accessibility.html"><span>03.5</span>空间可及性</a><a class="ep-child" data-en="Epitope &amp; Hotspot Selection" data-module="hotspot" data-name="表位与热点选择" data-output="Hotspot Library" data-pending="false" data-purpose="汇总候选热点及选择依据" href="epitope-candidates.html"><span>03.6</span>表位与热点选择</a></details><a aria-current="page" class="overview-link" href="#preparation"><span>04</span>靶点裁剪</a><a class="overview-link" href="rfd4-design.html"><span>05</span>RFD4 设计</a><a class="ep-child" href="vhh-preparation.html">VHH 设计准备</a><a class="overview-link" href="preliminary-qc.html"><span>06</span>基础质检</a><a class="overview-link" href="refolding.html"><span>07</span>独立复折叠</a><a class="overview-link" href="structure-evaluation.html"><span>08</span>结构评价</a><a class="overview-link" href="diversity-ranking.html"><span>09</span>多样性与排序</a><a class="overview-link" href="final-submission.html"><span>10</span>提交材料</a><div class="resource-nav"><a href="index.html#references"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><path d="M3 5c3-1 6 0 9 2 3-2 6-3 9-2v13c-3-1-6 0-9 2-3-2-6-3-9-2zM12 7v13"></path></svg>参考资料</a><a href="index.html#files"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><rect height="13" rx="2" width="12" x="8" y="8"></rect><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path></svg>项目文件</a><a href="https://github.com/Knitua/Protein-Design">GitHub 仓库 ↗</a></div></nav></aside>
+<button aria-label="收起导航" id="drawer-backdrop" tabindex="-1" type="button"></button>
+<div class="workspace-main"><header class="toolbar"><div class="breadcrumbs"><button aria-controls="sidebar" aria-expanded="true" aria-label="收起侧栏" id="toggle-sidebar" title="收起侧栏" type="button"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><rect height="16" rx="2.5" width="18" x="3" y="4"></rect><path d="M9 4v16"></path></svg></button><span>长江杯</span><i>/</i><span>EGFR</span><i>/</i><strong>靶点裁剪</strong></div><span class="review-date"><svg aria-hidden="true" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M7 3v5m10-5v5M3 11h18"></path></svg>内容核对 2026-11-28</span></header>
+<main id="preparation" tabindex="-1">
+<header class="prep-intro" id="cropping">
+<h1>靶点准备 <span>结构窗口与编号约定</span></h1>
+<p class="prep-identity">EGFR · 6ARU A 链</p>
+<p class="numbering-note"><strong>编号约定</strong>靶点残基默认按 UniProt P00533-1 全长序列编号。标有 auth、label 或 FASTA 序号的位置按各自字段读取。结合伙伴的残基使用其自身链的编号。</p>
+<p class="prep-summary">生成使用 6ARU A 链的局部实验坐标，复折叠使用人源 EGFR 胞外域标准序列。记录表位时用 UniProt 位点，配置 RFD4 时用生成输入文件中的链号和残基序号。</p>
+</header>
+<section aria-labelledby="window-title">
+<div class="section-head"><h2 id="window-title">结构窗口</h2><span id="prep-mode"></span></div>
+<div class="prep-view">
+<div class="prep-body">
+<div id="prep-scene"><img alt="裁剪结构" id="crop-poster" src="preparation/crop-only.png"/><img alt="裁剪在实验结构中的位置" id="context-poster" src="preparation/crop-in-context.png"/><div aria-label="可旋转的裁剪片段与实验结构" id="prep-canvas"></div></div>
+<aside aria-label="结构窗口说明" class="prep-info">
+<h3>生成用 Target CIF（mmCIF）</h3><p class="prep-range">335–535 <span>（201 aa）</span></p>
+<dl class="prep-meta"><div><dt>来源</dt><dd>6ARU A 链实验坐标</dd></div>
+<div><dt>覆盖区域</dt><dd class="seq-legend"><span><i style="background:#D66B56"></i>III 域</span><span><i style="background:#B48738"></i>IV 域</span></dd></div><div><dt>用途</dt><dd>RFD4 生成输入</dd></div></dl>
+<h3 class="prep-info-sub">原始实验结构（mmCIF）</h3><p>A 链为 EGFR 胞外区，B、C 链分别是 Fab 的轻链和重链片段，可用于对照已知抗体的结合位置。</p>
+</aside>
+</div>
+<div class="prep-slider"><label for="context-strength">参考结构显影</label><span>仅看片段</span>
+<input id="context-strength" max="100" min="0" type="range" value="50"/>
+<span>显示原结构</span><output for="context-strength" id="context-value">50%</output>
+<button id="prep-reset" type="button">复位视角</button></div>
+</div>
+</section>
+<section aria-labelledby="range-title">
+<div class="section-head"><h2 id="range-title">生成与复折叠范围</h2><span>UniProt P00533-1 · 全长 1,210 aa</span></div>
+<div class="prep-chart" id="prep-chart"><div class="seq-row seq-data-row" data-hi="1210" data-lo="1"><span class="seq-row-name">赛题范围<wbr/><span class="seq-qualifier">（UniProt 位点）</span></span><svg aria-hidden="true" class="seq-guides above"></svg><div aria-label="赛题范围（UniProt 位点），UniProt 1–645" class="seq-track" role="img"><i class="task" data-end="645" data-start="1" style="left:0.000000%;width:53.305785%" title="赛题范围（UniProt 位点） 1–645"></i></div><svg aria-hidden="true" class="seq-guides below"></svg></div><div class="seq-row seq-data-row" data-hi="1210" data-lo="1"><span class="seq-row-name">6ARU A 链 · EGFR 序列<wbr/><span class="seq-qualifier">（mmCIF）</span></span><svg aria-hidden="true" class="seq-guides above"></svg><div aria-label="6ARU A 链 · EGFR 序列（mmCIF），UniProt 25–640" class="seq-track" role="img"><i class="registered" data-end="640" data-start="25" style="left:1.983471%;width:50.909091%" title="6ARU A 链 · EGFR 序列（mmCIF） 25–640"></i></div><svg aria-hidden="true" class="seq-guides below"></svg></div><div class="seq-row seq-data-row" data-hi="1210" data-lo="1"><span class="seq-row-name">6ARU A 链 · Cα 坐标<wbr/><span class="seq-qualifier">（mmCIF）</span></span><svg aria-hidden="true" class="seq-guides above"></svg><div aria-label="6ARU A 链 · Cα 坐标（mmCIF），UniProt 无 Cα 25–27，28–636，无 Cα 637–640" class="seq-track" role="img"><i class="observed" data-end="636" data-start="28" style="left:2.231405%;width:50.330579%" title="6ARU A 链 · Cα 坐标（mmCIF） 28–636"></i><i class="gap" data-end="27" data-start="25" style="left:1.983471%;width:0.247934%" title="无 Cα 25–27"></i><i class="gap" data-end="640" data-start="637" style="left:52.561983%;width:0.330579%" title="无 Cα 637–640"></i></div><svg aria-hidden="true" class="seq-guides below"></svg></div><div class="seq-row seq-data-row" data-hi="1210" data-lo="1"><span class="seq-row-name">生成用 Target CIF<wbr/><span class="seq-qualifier">（mmCIF）</span></span><svg aria-hidden="true" class="seq-guides above"></svg><div aria-label="生成用 Target CIF（mmCIF），UniProt 335–535" class="seq-track" role="img"><i class="crop" data-end="535" data-start="335" style="left:27.603306%;width:16.611570%" title="生成用 Target CIF（mmCIF） 335–535"></i></div><svg aria-hidden="true" class="seq-guides below"></svg></div><div class="seq-row seq-data-row" data-hi="1210" data-lo="1"><span class="seq-row-name">复折叠序列<wbr/><span class="seq-qualifier">（FASTA）</span></span><svg aria-hidden="true" class="seq-guides above"></svg><div aria-label="复折叠序列（FASTA），UniProt 25–645" class="seq-track" role="img"><i class="refold" data-end="645" data-start="25" style="left:1.983471%;width:51.322314%" title="复折叠序列（FASTA） 25–645"></i></div><svg aria-hidden="true" class="seq-guides below"></svg></div><div class="seq-row"><span>UniProt 位点</span><div class="seq-ticks"><span style="left:0.00000%">1</span><span style="left:24.73118%">300</span><span style="left:49.54508%">600</span><span style="left:74.35897%">900</span><span style="left:100.00000%">1210</span></div></div><div class="seq-key seq-legend"><span><i class="gap"></i>构建体中有此位点，缺少 Cα 坐标</span></div></div>
+<div aria-label="范围说明" class="range-details" role="group"><article class="range-card"><h3>生成用 Target CIF（mmCIF）</h3><dl class="range-facts"><div><dt>取材来源</dt><dd>6ARU A 链实验坐标（作者编号 311–511）</dd></div><div><dt>UniProt 范围</dt><dd>335–535（201 aa）</dd></div><div><dt>输入文件编号</dt><dd>A 链 1–201（label_seq_id）</dd></div></dl><h4>选用理由</h4><ul><li>这段覆盖 III 域大部和 IV 域起始段，保留了已知 Fab 结合面附近的实验坐标。</li><li>片段沿用 6ARU 的坐标和作者编号，可以直接叠回 A 链，对照 Fab 的结合位置。</li></ul></article><article class="range-card"><h3>复折叠序列（FASTA）</h3><dl class="range-facts"><div><dt>取材来源</dt><dd>UniProt P00533-1 · 人源 EGFR 成熟胞外区标准序列</dd></div><div><dt>UniProt 范围</dt><dd>25–645（621 aa）</dd></div><div><dt>输入文件编号</dt><dd>FASTA 序号 1–621</dd></div></dl><h4>选用理由</h4><ul><li>用完整胞外区复核结合姿态，可以检查候选分子是否与生成片段以外的结构域碰撞。</li><li>取 UniProt 序列可保留两端。6ARU 中 25–27、637–640 缺少坐标，641–645 在构建体之外。</li><li>复折叠保留标准序列的 Asn540 和 Glu634。6ARU 在这两处分别为 Lys 和 Arg，均在生成范围之外。</li></ul></article></div>
+</section>
+<section aria-labelledby="rules-title">
+<div class="section-head"><h2 id="rules-title">编号约定与使用规则</h2></div>
+<table class="number-guide"><caption class="prep-sr">页面中使用的编号</caption>
+<thead><tr><th scope="col">编号体系</th><th scope="col">位置依据</th><th scope="col">主要用途</th></tr></thead>
+<tbody>
+<tr><th scope="row">UniProt 位点</th><td>P00533-1 参考序列</td><td>跨结构引用位点，跨物种比较时先对齐序列</td></tr>
+<tr><th scope="row">原始实验结构（mmCIF）</th><td>6ARU A 链</td><td>在实验结构中定位残基</td></tr>
+<tr><th scope="row">生成用 Target CIF（mmCIF）</th><td>裁剪片段的聚合物序列</td><td>选择 RFD4 输入中的链与残基</td></tr>
+<tr><th scope="row">复折叠序列（FASTA）</th><td>25–645 的序列，从 1 起计</td><td>在复折叠输入序列中定位残基</td></tr>
+</tbody>
+</table>
+<div class="number-fields"><h3>编号字段说明</h3>
+<dl><div><dt><code>auth_asym_id</code></dt><dd>结构作者使用的链名，与 <code>auth_seq_id</code> 合用可定位到这条链上的残基。</dd></div>
+<div><dt><code>auth_seq_id</code></dt><dd>作者给残基使用的编号，与作者链号一起读。</dd></div>
+<div><dt><code>label_asym_id</code></dt><dd>对蛋白质来说，这是当前 mmCIF 文件给每条链分配的标识。先用它选链，再用 <code>label_seq_id</code> 选这条链上的残基。</dd></div>
+<div><dt><code>label_seq_id</code></dt><dd>残基在当前 CIF 聚合物序列中的序号，包含已登记但缺失坐标的位置。</dd></div></dl>
+</div>
+<aside aria-labelledby="number-warning-title" class="number-warning"><h3 id="number-warning-title">编号使用注意</h3>
+<p>PyMOL 通常显示作者编号。填写 RFD4 的 <code>contig</code> 或 <code>conditions</code> 时，使用实际输入 CIF 的 <strong><code>label_asym_id</code> 和 <code>label_seq_id</code></strong>。</p>
+<p class="rule-example">例如 UniProt 535，在 6ARU 中的作者编号是 <strong>A:511</strong>，在生成用 Target CIF（mmCIF）中应选 <strong>A:201</strong>。</p>
+</aside>
+</section>
+<section aria-labelledby="lookup-title">
+<div class="section-head"><h2 id="lookup-title">位点查询</h2><span>可查 UniProt 1–645</span></div>
+<div class="prep-lookup">
+<div class="prep-controls">
+<label for="number-system">按哪种编号查</label>
+<select id="number-system"><option value="u">UniProt 位点</option><option value="auth">原始实验结构（mmCIF） · auth_seq_id</option><option value="label">原始实验结构（mmCIF） · label_seq_id</option><option value="cropLabel">生成用 Target CIF（mmCIF） · label_seq_id</option><option value="refold">复折叠序列（FASTA）</option></select>
+<label for="site-number">残基编号</label>
+<input autocomplete="off" id="site-number" inputmode="numeric" type="text" value="535"/>
+<div class="site-examples"><span>UniProt 示例位点</span><div><button data-site="335" type="button">335 · 裁剪起点</button><button data-site="535" type="button">535 · 裁剪终点</button><button data-site="25" type="button">25 · 缺失坐标</button><button data-site="540" type="button">540 · 序列差异</button><button data-site="641" type="button">641 · 构建体外</button></div></div>
+</div>
+<div class="prep-result"><h3>查询结果</h3>
+<p id="site-status" role="status"></p><p hidden="" id="site-detail"></p>
+<table aria-label="位点编号对照" class="site-table" id="site-result-table"><tbody id="site-values"></tbody></table>
+</div>
+</div>
+</section>
+<section aria-labelledby="exports-title">
+<div class="section-head"><h2 id="exports-title">导出文件</h2></div>
+<div class="prep-exports"><a download="" href="preparation/6ARU_original.cif"><strong>原始实验结构（mmCIF）<span aria-hidden="true">↓</span></strong><small>原始参考结构与结合伙伴</small></a><a download="" href="preparation/EGFR_6ARU_A_U335-535.cif"><strong>生成用 Target CIF（mmCIF）<span aria-hidden="true">↓</span></strong><small>RFD4 生成所用的裁剪坐标</small></a><a download="" href="preparation/EGFR_P00533-1_U25-645.fasta"><strong>复折叠序列（FASTA）<span aria-hidden="true">↓</span></strong><small>人源 EGFR 胞外域标准序列</small></a><a download="" href="preparation/EGFR_6ARU_numbering.tsv"><strong>残基编号映射表（TSV）<span aria-hidden="true">↓</span></strong><small>逐位编号、残基身份与坐标状态</small></a></div>
+<footer class="prep-sources"><h3>数据与文档</h3><div class="sources"><a href="https://aiprotein.sjtu.edu.cn/targets" rel="noreferrer" target="_blank">赛题靶点 ↗</a><a href="https://www.rcsb.org/structure/6ARU" rel="noreferrer" target="_blank">实验结构 ↗</a><a href="https://www.uniprot.org/uniprotkb/P00533/entry" rel="noreferrer" target="_blank">标准序列 ↗</a><a href="https://rfd4-proteina.org/latest/reference/yaml-json.html#contig-tokens" rel="noreferrer" target="_blank">RFD4 输入编号 ↗</a><a href="https://mmcif.wwpdb.org/dictionaries/mmcif_pdbx_v50.dic/Items/_atom_site.label_seq_id.html" rel="noreferrer" target="_blank">mmCIF 字段定义 ↗</a></div></footer>
+</section>
+</main>
+</div>
+<dialog id="lightbox"><div class="light-top"><strong></strong><a id="full-image" rel="noreferrer" target="_blank">打开原图 ↗</a><button aria-label="关闭大图" id="close">关闭 ×</button></div><img alt=""/></dialog></body></html>

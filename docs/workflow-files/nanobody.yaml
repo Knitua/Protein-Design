@@ -1,0 +1,32 @@
+EGFR_A__VHH_caplacizumab:
+  input: EGFR_A__VHH_caplacizumab.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_HOT:
+      true:
+        - select: "sel('A/*/74/NE2')"
+        - select: "sel('A/*/99/NE2')"
+EGFR_A__VHH_ozoralizumab:
+  input: EGFR_A__VHH_ozoralizumab.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_HOT:
+      true:
+        - select: "sel('A/*/74/NE2')"
+        - select: "sel('A/*/99/NE2')"
+EGFR_A__VHH_vobarilizumab:
+  input: EGFR_A__VHH_vobarilizumab.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_HOT:
+      true:
+        - select: "sel('A/*/74/NE2')"
+        - select: "sel('A/*/99/NE2')"
+EGFR_A__h-NbBCII10:
+  input: EGFR_A__h-NbBCII10.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_HOT:
+      true:
+        - select: "sel('A/*/74/NE2')"
+        - select: "sel('A/*/99/NE2')"

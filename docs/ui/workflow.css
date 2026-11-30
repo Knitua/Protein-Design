@@ -1,0 +1,37 @@
+.wf>section{margin:28px 0;padding:0}.wf-intro{color:#394d62;max-width:84ch;line-height:1.7}.wf-facts{display:flex;flex-wrap:wrap;border-block:1px solid var(--line);margin:20px 0 22px}.wf-facts>div{padding:12px 24px 13px 0;min-width:125px}.wf-facts dt{font-size:12px;color:#526780}.wf-facts dd{margin:3px 0 0;font-size:19px;font-weight:650}.wf-controls,.wf-pager,.wf-links,.wf-head{display:flex;align-items:center;gap:9px 16px;flex-wrap:wrap}.wf-controls,.wf-pager,.wf-links{font-size:13px}.wf-controls{margin:10px 0}.wf-controls input[type=search]{max-width:100%;border:1px solid var(--line);border-radius:5px;padding:5px 7px}.wf-controls label{color:#52617a}.wf-table{overflow:auto;border:1px solid var(--line);border-radius:8px}.wf-table td{white-space:nowrap;font-variant-numeric:tabular-nums}.wf-table td:first-child{font-family:ui-monospace,Menlo,monospace;font-size:12px}.wf-pager{justify-content:flex-end;margin:10px 0}.wf-pager span{margin-right:auto}.wf li+li{margin-top:5px}.wf ul{padding-left:20px}.wf-links a{line-height:2}.wf [hidden]{display:none}.wf-head{justify-content:space-between}.wf-head h2{margin:0}.wf-scene{border:1px solid var(--line);border-radius:9px;overflow:hidden}.wf-scene .wf-head,.wf-scene .wf-controls,.wf-scene p{padding:8px 14px;margin:0}.wf-scene p{color:var(--muted);font-size:12px}.wf-scene .gx-canvas{height:310px}.wf-scene label:has(#wf-design){color:#356e9d}.wf-scene label:has(#wf-fold){color:#b76537}.wf-controls select{max-width:180px}.wf button:disabled{opacity:.45}.wf [aria-current=true]{font-weight:bold}
+
+.wf-guide .wf-head { margin-bottom:12px }
+.wf-guide .wf-head h2 { margin:0 }
+.wf-guide .wf-head a,.wf-original figcaption,.wf-guide-sources { font-size:13px }
+.wf-original { border:1px solid var(--line); border-radius:9px; margin:0; overflow:hidden; background:white }
+.wf-map { position:relative; margin:clamp(6px,1.3vw,18px) auto; width:calc(100% - 24px); max-width:1080px }
+.wf-map img { display:block; width:100%; height:auto }
+.wf-map-area { position:absolute; display:block; border-radius:6px }
+.wf-map-area:has(span) { box-shadow:inset 0 0 0 2px #486f9b }
+.wf-map-area span { position:absolute; right:5px; top:-8px; padding:0 5px; border-radius:3px; background:#365b82; color:white; font-size:11px; line-height:16px }
+.wf-map-area:hover,.wf-map-area:focus-visible { outline:2px solid #3b6898; background:rgb(69 111 158 / 9%); outline-offset:-2px }
+.wf-original figcaption { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:9px 15px; border-top:1px solid var(--line); color:var(--muted) }
+.wf-original figcaption a { white-space:nowrap; cursor:zoom-in }
+.wf-route { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 18px; margin:16px 0 24px; padding:11px 16px; background:#f3f7fb; border-left:3px solid #52739d; border-radius:3px }
+.wf-route ol { list-style:none; display:flex; flex-wrap:wrap; gap:4px 9px; margin:0; padding:0; color:#25476c; font-weight:600 }
+.wf-route li+li { margin:0 }
+.wf-route li+li::before { content:"→"; margin-right:9px; color:#7489a4 }
+.wf-route p { flex-basis:100%; margin:3px 0; color:#40556c }
+.wf-guide p,.wf-guide-terms { line-height:1.6 }
+.wf-guide-terms { margin:9px 0 15px; border-block:1px solid var(--line) }
+.wf-guide-terms>div { display:grid; grid-template-columns:minmax(160px,25%) 1fr; align-items:baseline; gap:16px; padding:9px 10px; scroll-margin-top:calc(var(--bar) + 16px) }
+.wf-guide-terms>div+div { border-top:1px solid var(--line) }
+.wf-guide-terms>div:target { background:#eff5fc; box-shadow:inset 3px 0 #5177a6 }
+.wf-guide-terms dt { font-weight:650 }
+.wf-guide-terms small { display:block; color:#526783; font-weight:400 }
+.wf-guide-terms dd { margin:0; color:#34485e }
+.wf-used { font-size:11px; color:#2b537f; border:1px solid #bdcfe2; border-radius:4px; padding:1px 4px; margin-left:8px; white-space:nowrap }
+.wf-guide-more>summary { cursor:pointer; color:#354c66; font-weight:600 }
+.wf-guide-sources { display:flex; gap:5px 16px; flex-wrap:wrap; margin-top:12px }
+@media(max-width:640px){
+ .wf-guide-terms>div { grid-template-columns:1fr; gap:2px }
+ .wf-guide-terms small { display:inline; margin-left:8px }
+ .wf-map { width:100% }
+ .wf-map-area span { display:none }
+ .wf-route { gap:6px }
+}

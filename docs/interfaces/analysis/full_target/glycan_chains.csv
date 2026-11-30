@@ -1,0 +1,14 @@
+reference,sugar_label_chain,role,protein_label_chain,uniprot_position,protein_auth_position,composition,heavy_atoms
+6ARU_ASU,D,target,A,352,328,BMA:1;MAN:5;NAG:2,94
+6ARU_ASU,E,target,A,444,420,NAG:2,28
+6ARU_ASU,F,target,A,361,337,NAG:1,14
+6ARU_ASU,G,target,A,413,389,NAG:1,14
+6ARU_ASU,H,other_protein,C,,88,NAG:1,14
+4KRL,C,target,B,352,328,NAG:2,28
+4KRL,E,target,B,361,337,NAG:1,14
+4KRL,F,target,B,444,420,NAG:1,14
+3C09,O,unassigned,,,,NAG:1,14
+3C09,P,unassigned,,,,NAG:1,14
+3C09,Q,unassigned,,,,BMA:1,11
+3C09,R,unassigned,,,,NAG:1,14
+3C09,S,unassigned,,,,NAG:1,14

@@ -1,0 +1,47 @@
+{
+  "proposal": [
+    334,
+    636
+  ],
+  "parent": "6ARU_ASU",
+  "cif": "P00533_334-636.cif",
+  "covered_domains": [
+    "III 域",
+    "IV 域"
+  ],
+  "rules": {
+    "epitope_stage": "../../02_epitope_analysis",
+    "structure_file": "../../02_epitope_analysis/references/6ARU.cif",
+    "domains_source": "../../01_competition/results/内容.json",
+    "domain_labels": [
+      "I 域",
+      "II 域",
+      "III 域",
+      "IV 域"
+    ],
+    "max_footprint_delta_A2": 5,
+    "max_peptide_CN_A": 2.0,
+    "prior_coordinate_file": "../../03_target_preparation/results/EGFR_6ARU_A_U335-535.cif"
+  },
+  "per_patch": {
+    "A": {
+      "covered": 6,
+      "total": 6,
+      "hotspots": [
+        408,
+        442
+      ]
+    },
+    "B": {
+      "covered": 21,
+      "total": 21,
+      "hotspots": [
+        478,
+        484
+      ]
+    }
+  },
+  "max_added_A2": 63.191,
+  "max_added_site": 602,
+  "positions_added_above_tolerance": 18
+}

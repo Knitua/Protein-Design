@@ -1,0 +1,615 @@
+{
+  "refined_grid_check": {
+    "grid_A": 0.6,
+    "windows": [
+      {
+        "center": 325,
+        "domain": "II",
+        "width_A": 14,
+        "footprint": "266 267 268 279 280 281 283 285 293 294 302 303 304 316 318 320 321 323 325 327 328",
+        "residues": 21,
+        "area_A2": 692.82,
+        "unassigned_to_references": 19,
+        "new_side_free_native_A2": 515.96,
+        "new_side_free_augmented_A2": 515.96,
+        "native_occluded_pct": 0.0,
+        "augmented_occluded_pct": 0.0,
+        "median_rsasa": 0.337,
+        "observed_in_1IVO": 19,
+        "6ARU_ASU": 0,
+        "4KRL": 0,
+        "3C09": 0,
+        "4KRO": 2,
+        "7OM4": 0,
+        "EGF": 0
+      },
+      {
+        "center": 421,
+        "domain": "III",
+        "width_A": 14,
+        "footprint": "332 393 396 397 399 414 415 416 418 421 422 424 451 452 454 519 521 523 533 534",
+        "residues": 20,
+        "area_A2": 733.78,
+        "unassigned_to_references": 16,
+        "new_side_free_native_A2": 614.98,
+        "new_side_free_augmented_A2": 614.98,
+        "native_occluded_pct": 0.73,
+        "augmented_occluded_pct": 0.73,
+        "median_rsasa": 0.332,
+        "observed_in_1IVO": 19,
+        "6ARU_ASU": 0,
+        "4KRL": 0,
+        "3C09": 1,
+        "4KRO": 4,
+        "7OM4": 0,
+        "EGF": 0
+      },
+      {
+        "center": 555,
+        "domain": "IV",
+        "width_A": 14,
+        "footprint": "330 521 526 530 531 532 533 534 540 546 551 552 553 554 555 556 557 558 559 560 574",
+        "residues": 21,
+        "area_A2": 841.97,
+        "unassigned_to_references": 21,
+        "new_side_free_native_A2": 710.69,
+        "new_side_free_augmented_A2": 710.69,
+        "native_occluded_pct": 0.0,
+        "augmented_occluded_pct": 0.0,
+        "median_rsasa": 0.398,
+        "observed_in_1IVO": 7,
+        "6ARU_ASU": 0,
+        "4KRL": 0,
+        "3C09": 0,
+        "4KRO": 0,
+        "7OM4": 0,
+        "EGF": 0
+      }
+    ]
+  },
+  "receptor_CA": 609,
+  "surface_centers": 529,
+  "mesh_step_A": 0.8,
+  "water_radius_A": 1.4,
+  "geodesic_windows_A": [
+    10,
+    14,
+    18
+  ],
+  "min_drawn_area_A2": 4.0,
+  "windows": 1587,
+  "EGF_I": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    46,
+    53,
+    69,
+    92,
+    93,
+    113,
+    114,
+    122,
+    123,
+    125
+  ],
+  "domain_I_mapping": {
+    "fit_CA": 157,
+    "domain_I_CA_RMSD": 0.648,
+    "footprint_CA_RMSD": 0.531,
+    "transferred_EGF_other_domain_residues_under_2A": []
+  },
+  "E421_sensitivity": {
+    "10": {
+      "compared": 56,
+      "rank": null,
+      "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+    },
+    "14": {
+      "compared": 80,
+      "rank": 1,
+      "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+    },
+    "18": {
+      "compared": 115,
+      "rank": 8,
+      "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+    }
+  },
+  "compared_regions": {
+    "EGF_I": {
+      "sites": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        46,
+        53,
+        69,
+        92,
+        93,
+        113,
+        114,
+        122,
+        123,
+        125
+      ],
+      "common_CA": 17,
+      "local_CA_RMSD": 0.443,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          17,
+          16,
+          15,
+          15,
+          15,
+          15
+        ],
+        "1IVO": [
+          14,
+          11,
+          6,
+          4,
+          4,
+          1
+        ]
+      }
+    },
+    "3v1": {
+      "sites": [
+        241,
+        244,
+        246,
+        255,
+        258
+      ],
+      "common_CA": 5,
+      "local_CA_RMSD": 0.496,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "1IVO": [
+          5,
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "4v1": {
+      "sites": [
+        521,
+        531,
+        534,
+        545,
+        546,
+        557
+      ],
+      "common_CA": 3,
+      "local_CA_RMSD": 0.35,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "1IVO": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "window_421": {
+      "sites": [
+        332,
+        390,
+        393,
+        396,
+        397,
+        399,
+        414,
+        415,
+        416,
+        421,
+        422,
+        424,
+        447,
+        451,
+        452,
+        518,
+        519,
+        521,
+        533,
+        534
+      ],
+      "common_CA": 19,
+      "local_CA_RMSD": 0.459,
+      "weighted_residue_shielding_pct": {
+        "original": 2.24,
+        "augmented": 2.24
+      },
+      "probes": {
+        "6ARU": [
+          20,
+          20,
+          16,
+          15,
+          12,
+          8
+        ],
+        "1IVO": [
+          19,
+          19,
+          15,
+          15,
+          13,
+          12
+        ]
+      }
+    },
+    "window_325": {
+      "sites": [
+        266,
+        267,
+        268,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        283,
+        285,
+        293,
+        294,
+        302,
+        303,
+        304,
+        316,
+        318,
+        320,
+        321,
+        323,
+        325,
+        327,
+        328
+      ],
+      "common_CA": 22,
+      "local_CA_RMSD": 2.533,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          24,
+          20,
+          18,
+          13,
+          12,
+          11
+        ],
+        "1IVO": [
+          22,
+          21,
+          17,
+          13,
+          10,
+          9
+        ]
+      }
+    },
+    "window_555": {
+      "sites": [
+        330,
+        526,
+        530,
+        531,
+        532,
+        533,
+        534,
+        540,
+        546,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        574
+      ],
+      "common_CA": 6,
+      "local_CA_RMSD": 1.046,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          20,
+          20,
+          16,
+          15,
+          13,
+          11
+        ],
+        "1IVO": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ]
+      }
+    },
+    "window_387": {
+      "sites": [
+        353,
+        373,
+        376,
+        377,
+        378,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414
+      ],
+      "common_CA": 18,
+      "local_CA_RMSD": 0.523,
+      "weighted_residue_shielding_pct": {
+        "original": 10.54,
+        "augmented": 10.54
+      },
+      "probes": {
+        "6ARU": [
+          18,
+          18,
+          15,
+          12,
+          10,
+          10
+        ],
+        "1IVO": [
+          18,
+          16,
+          13,
+          12,
+          12,
+          11
+        ]
+      }
+    },
+    "window_241": {
+      "sites": [
+        105,
+        141,
+        209,
+        211,
+        224,
+        229,
+        230,
+        240,
+        241,
+        242,
+        243,
+        244,
+        246,
+        247,
+        248,
+        249,
+        255,
+        258
+      ],
+      "common_CA": 18,
+      "local_CA_RMSD": 1.19,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          18,
+          17,
+          16,
+          15,
+          13,
+          12
+        ],
+        "1IVO": [
+          18,
+          18,
+          13,
+          11,
+          11,
+          9
+        ]
+      }
+    },
+    "window_244": {
+      "sites": [
+        233,
+        243,
+        244,
+        245,
+        246,
+        247,
+        257,
+        258,
+        259,
+        261
+      ],
+      "common_CA": 10,
+      "local_CA_RMSD": 0.556,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 0.0
+      },
+      "probes": {
+        "6ARU": [
+          10,
+          10,
+          10,
+          9,
+          8,
+          8
+        ],
+        "1IVO": [
+          10,
+          9,
+          6,
+          6,
+          6,
+          5
+        ]
+      }
+    },
+    "window_521": {
+      "sites": [
+        393,
+        396,
+        414,
+        415,
+        416,
+        421,
+        422,
+        447,
+        451,
+        452,
+        507,
+        518,
+        519,
+        520,
+        521,
+        531,
+        532,
+        533,
+        534
+      ],
+      "common_CA": 19,
+      "local_CA_RMSD": 1.343,
+      "weighted_residue_shielding_pct": {
+        "original": 2.55,
+        "augmented": 2.55
+      },
+      "probes": {
+        "6ARU": [
+          19,
+          19,
+          15,
+          15,
+          12,
+          10
+        ],
+        "1IVO": [
+          19,
+          19,
+          15,
+          15,
+          15,
+          14
+        ]
+      }
+    },
+    "window_534": {
+      "sites": [
+        451,
+        507,
+        509,
+        518,
+        519,
+        520,
+        521,
+        531,
+        532,
+        533,
+        534,
+        536,
+        537,
+        538,
+        540,
+        546,
+        557
+      ],
+      "common_CA": 12,
+      "local_CA_RMSD": 1.621,
+      "weighted_residue_shielding_pct": {
+        "original": 0.0,
+        "augmented": 1.82
+      },
+      "probes": {
+        "6ARU": [
+          17,
+          17,
+          16,
+          16,
+          14,
+          13
+        ],
+        "1IVO": [
+          12,
+          12,
+          11,
+          11,
+          11,
+          11
+        ]
+      }
+    }
+  },
+  "probe_radii_A": [
+    1.4,
+    3,
+    6,
+    9,
+    12,
+    15
+  ]
+}

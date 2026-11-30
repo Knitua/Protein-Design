@@ -1,0 +1,157 @@
+candidate,anchor,single_radius_A,position,aa,auth,label,rsasa,sidechain,native,augmented,primary,alternate,reference_contact,primary_1.4A,primary_3A,primary_6A,primary_9A,primary_12A,primary_15A,alternate_1.4A,alternate_3A,alternate_6A,alternate_9A,alternate_12A,alternate_15A
+1,False,12,373,P,349,349,0.32101,47.04718,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+1,False,12,374,V,350,350,0.198811,29.43594,0.318364,0.318364,False,False,共同接触,True,True,True,True,False,False,True,True,False,False,False,False
+1,False,12,377,R,353,353,0.597517,134.10909,0.0,0.0,True,True,共同接触,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,406,L,382,382,0.050068,10.06357,0.0,0.0,False,False,仅 6ARU,True,True,False,False,False,False,False,False,False,False,False,False
+1,False,12,408,Q,384,384,0.352862,68.67935,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+1,False,12,432,Q,408,408,0.164659,35.03561,0.0,0.0,False,False,仅 6ARU,True,True,True,True,False,False,True,True,False,False,False,False
+1,False,12,433,H,409,409,0.659037,99.28873,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+1,False,12,435,Q,411,411,0.390046,83.88055,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,True,True,False,False,False
+1,False,12,436,F,412,412,0.157819,36.98361,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,True,False,False,False,False
+1,False,12,439,A,415,415,0.046219,5.28337,0.0,0.0,False,False,仅 6ARU,True,False,False,False,False,False,False,False,False,False,False,False
+1,False,12,441,V,417,417,0.240022,41.76381,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,False,False,False,False,False
+1,False,12,442,S,418,418,0.431413,47.44889,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+1,False,12,462,I,438,438,0.137927,27.17163,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,False,False,False,False,False,False
+1,False,12,464,S,440,440,0.197895,30.67379,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,False,False,False,False,False
+1,False,12,465,G,441,441,0.257849,0.0,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,True,False,False,False,False
+1,False,12,467,K,443,443,0.544298,115.90886,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,489,K,465,465,0.463086,107.57468,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,490,I,466,466,0.296625,24.40415,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,491,I,467,467,0.394625,74.21882,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,492,S,468,468,0.615946,64.58987,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,493,N,469,469,0.193079,8.73435,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,495,G,471,471,0.320186,0.0,0.0,0.0,True,False,仅 6ARU,True,True,True,True,True,True,True,True,True,True,False,False
+1,False,12,496,E,472,472,0.47819,98.67161,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+1,False,12,497,N,473,473,0.633782,117.08429,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+2,False,12,349,L,325,325,0.615387,115.98263,0.14299,0.14299,True,False,仅 4KRL,True,True,True,True,True,False,True,True,False,False,False,False
+2,False,12,370,H,346,346,0.145856,32.67184,0.0,0.0,False,False,仅 4KRL,True,True,True,False,False,False,True,True,False,False,False,False
+2,False,12,372,L,348,348,0.128924,25.91369,0.0,0.0,False,False,仅 4KRL,True,True,True,True,False,False,False,False,False,False,False,False
+2,False,12,373,P,349,349,0.32101,47.04718,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+2,False,12,374,V,350,350,0.198811,29.43594,0.318364,0.318364,False,False,共同接触,True,True,True,True,False,False,True,True,False,False,False,False
+2,False,12,377,R,353,353,0.597517,134.10909,0.0,0.0,True,True,共同接触,True,True,True,True,True,True,True,True,True,True,True,True
+2,False,12,379,D,355,355,0.16692,27.49196,0.214149,0.214149,False,False,仅 4KRL,True,True,True,False,False,False,True,True,False,False,False,False
+2,False,12,381,F,357,357,0.734073,147.17969,0.003801,0.003801,True,False,仅 4KRL,True,True,True,True,True,True,True,True,True,True,False,False
+2,False,12,382,T,358,358,0.480999,60.20747,0.573932,0.573932,False,True,仅 4KRL,True,True,True,False,False,False,True,True,True,True,True,True
+2,False,12,408,Q,384,384,0.352862,68.67935,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+2,False,12,433,H,409,409,0.659037,99.28873,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+2,False,12,442,S,418,418,0.431413,47.44889,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+3,False,12,36,N,12,12,0.267911,46.31804,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,False,False,False,False,False
+3,False,12,37,K,13,13,0.347409,80.2027,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3,False,12,38,L,14,14,0.407359,70.19339,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,False,False,False,False,False,False
+3,True,12,39,T,15,15,0.438904,67.84853,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,False,False,False,False,False,False
+3,False,12,40,Q,16,16,0.336012,50.50056,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,False
+3,False,12,41,L,17,17,0.302908,55.34963,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,False,False,False,False,False
+3,False,12,42,G,18,18,0.48272,0.0,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+3,False,12,46,D,22,22,0.347842,64.50849,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+3,False,12,53,R,29,29,0.597348,128.18549,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+3,False,12,69,Y,45,45,0.158843,40.43649,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3,False,12,92,A,68,68,0.017333,2.01271,0.0,0.0,False,False,两份足迹之外,True,False,False,False,False,False,False,False,False,False,False,False
+3,False,12,93,L,69,69,0.280464,50.56943,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3,False,12,113,Y,89,89,0.090319,9.54921,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3,True,12,114,E,90,90,0.400529,85.04106,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,False
+3,False,12,122,L,98,98,0.091232,18.11442,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,False,False,False,False,False
+3,False,12,123,S,99,99,0.207109,32.10195,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3,False,12,125,Y,101,101,0.378019,88.48111,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,False
+4,False,12,332,P,308,308,0.399601,48.80831,0.0,0.0,True,,两份足迹之外,True,True,True,True,True,False,,,,,,
+4,False,12,390,Q,366,366,0.562805,113.86576,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,False,12,393,D,369,369,0.340925,54.24407,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,False,12,396,K,372,372,0.257844,58.53376,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,False,12,397,T,373,373,0.196835,30.44229,0.0,0.0,False,True,两份足迹之外,True,True,True,True,False,False,True,True,True,True,True,True
+4,False,12,399,K,375,375,0.266865,62.9801,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,True,True,False,False
+4,False,12,414,R,390,390,0.323429,87.41828,0.253838,0.253838,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,False,12,415,T,391,391,0.440794,71.32149,0.129417,0.129417,False,True,两份足迹之外,True,True,True,True,False,False,True,True,True,True,True,True
+4,False,12,416,D,392,392,0.132145,25.50389,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,True,False,False,False,False
+4,False,12,421,E,397,397,0.20449,41.80645,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,False
+4,False,12,422,N,398,398,0.372099,69.18255,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,False,True,True,True,True,True,True
+4,True,12,424,E,400,400,0.429592,94.20802,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,False,True,True,True,True,False,False
+4,False,12,447,S,423,423,0.059045,9.15205,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,True,False,False,False,False
+4,False,12,451,R,427,427,0.134896,22.6753,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,True,False,False,False,False
+4,False,12,452,S,428,428,0.205804,28.51923,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,True,False,False,False,False
+4,False,12,518,P,494,494,0.358605,52.33056,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,False,True,True,True,True,True,True
+4,False,12,519,E,495,495,0.389535,86.86638,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,False,12,521,R,497,497,0.401088,103.20138,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4,True,12,533,R,509,509,0.767326,189.44949,0.0,0.0,False,True,两份足迹之外,True,True,True,True,False,False,True,True,True,True,True,True
+4,False,12,534,E,510,510,0.365598,80.38925,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+A,False,12,373,P,349,349,0.32101,47.04718,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+A,False,12,374,V,350,350,0.198811,29.43594,0.318364,0.318364,False,False,共同接触,True,True,True,True,False,False,True,True,False,False,False,False
+A,False,12,377,R,353,353,0.597517,134.10909,0.0,0.0,True,True,共同接触,True,True,True,True,True,True,True,True,True,True,True,True
+A,True,12,408,Q,384,384,0.352862,68.67935,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+A,True,12,433,H,409,409,0.659037,99.28873,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,True,False,False,False,False
+A,False,12,442,S,418,418,0.431413,47.44889,0.0,0.0,True,False,共同接触,True,True,True,True,True,True,True,False,False,False,False,False
+5,False,12,454,K,430,430,0.525088,105.97809,0.0,0.0,False,True,两份足迹之外,True,True,True,True,False,False,True,True,True,True,True,True
+5,False,12,455,E,431,431,0.348589,77.73524,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+5,False,12,457,S,433,433,0.159363,22.66394,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,False,True,False,False,False,False,False
+5,False,12,458,D,434,434,0.269855,52.08206,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+5,False,12,460,D,436,436,0.196701,37.73547,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+5,False,12,472,A,448,448,0.037164,2.51589,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,False,False,False,False,False
+5,False,12,473,N,449,449,0.314335,33.54804,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,476,N,452,452,0.435105,76.58415,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,477,W,453,453,0.052849,12.32787,0.0,0.0,False,False,两份足迹之外,True,True,True,True,False,False,True,True,True,False,False,False
+5,True,12,478,K,454,454,0.67298,137.44252,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,479,K,455,455,0.518032,93.88231,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,480,L,456,456,0.069248,12.57946,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,False,False,False,False,False
+5,False,12,481,F,457,457,0.109339,7.0445,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,482,G,458,458,0.522669,0.0,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,483,T,459,459,0.369489,47.52199,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,True,False,False
+5,True,12,484,S,460,460,0.769433,78.64077,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,485,G,461,461,0.541951,0.0,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,486,Q,462,462,0.074969,2.76748,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,True,False,False,False,False
+5,False,12,487,K,463,463,0.613381,140.59439,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+5,False,12,488,T,464,464,0.322733,17.79864,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,False
+5,False,12,490,I,466,466,0.296625,24.40415,0.0,0.0,True,True,仅 6ARU,True,True,True,True,True,True,True,True,True,True,True,True
+6,True,12,316,Y,292,292,0.398221,100.20352,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,False,True,True,True,True,True,True
+6,False,12,318,M,294,294,0.238276,42.3039,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+6,False,12,332,P,308,308,0.399601,48.80831,0.0,0.0,True,,两份足迹之外,True,True,True,True,True,False,,,,,,
+6,True,12,334,R,310,310,0.640189,136.5007,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+6,False,12,363,T,339,339,0.043652,6.1688,0.0,0.0,False,False,两份足迹之外,True,False,False,False,False,False,True,True,False,False,False,False
+6,False,12,364,S,340,340,0.023957,3.71337,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,False,False,False,False,False
+6,False,12,399,K,375,375,0.266865,62.9801,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,True,True,False,False
+6,False,12,400,E,376,376,0.143684,32.04148,0.0,0.0,False,False,两份足迹之外,True,True,True,True,False,False,True,True,False,False,False,False
+6,False,12,424,E,400,400,0.429592,94.20802,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,False,True,True,True,True,False,False
+6,False,12,425,I,401,401,0.106,20.8819,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,False,True,True,True,False,False,False
+6,False,12,427,R,403,403,0.236379,62.31238,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+6,False,12,429,R,405,405,0.609566,135.2275,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+6,False,12,454,K,430,430,0.525088,105.97809,0.0,0.0,False,True,两份足迹之外,True,True,True,True,False,False,True,True,True,True,True,True
+6,False,12,455,E,431,431,0.348589,77.73524,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+6,False,12,457,S,433,433,0.159363,22.66394,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,False,True,False,False,False,False,False
+6,False,12,479,K,455,455,0.518032,93.88231,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+6,False,12,480,L,456,456,0.069248,12.57946,0.0,0.0,False,False,两份足迹之外,True,True,False,False,False,False,True,False,False,False,False,False
+6,False,12,481,F,457,457,0.109339,7.0445,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+6,False,12,482,G,458,458,0.522669,0.0,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+6,False,12,483,T,459,459,0.369489,47.52199,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,True,False,False
+6,False,12,484,S,460,460,0.769433,78.64077,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,160,E,136,136,0.536986,95.55107,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,161,S,137,137,0.226327,13.58582,0.0,0.0,False,False,两份足迹之外,True,True,True,True,False,False,True,True,True,True,False,False
+7,False,12,162,I,138,138,0.060054,0.0,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,False,False,False,False
+7,False,12,163,Q,139,139,0.183351,36.47369,0.0,0.176725,False,False,两份足迹之外,True,True,True,True,False,False,True,True,True,False,False,False
+7,False,12,164,W,140,140,0.084594,20.46401,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,False,False,False,False
+7,False,12,165,R,141,141,0.59496,159.871,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,166,D,142,142,0.004797,0.69803,0.0,0.0,False,False,两份足迹之外,True,False,False,False,False,False,False,False,False,False,False,False
+7,False,12,173,L,149,149,0.337224,47.55036,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,174,S,150,150,0.602412,50.67772,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,176,M,152,152,0.21002,18.66708,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,True,False,False
+7,False,12,177,S,153,153,0.224367,31.75779,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,178,M,154,154,0.303711,24.40415,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+7,False,12,180,F,156,156,0.210766,23.64939,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,196,N,172,172,0.682967,81.95953,0.0,0.411465,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,197,G,173,173,0.31718,0.0,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,198,S,174,174,0.017648,2.73538,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,False,False,False,False
+7,False,12,212,K,188,188,0.330459,63.47902,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,True,False,False,False
+7,False,12,213,I,189,189,0.41197,48.55672,0.0,0.1302,True,True,两份足迹之外,True,True,True,True,True,False,True,True,True,True,True,False
+7,False,12,214,I,190,190,0.216531,41.00904,0.0,0.44235,False,False,两份足迹之外,True,True,True,False,False,False,True,True,True,False,False,False
+7,False,12,215,C,191,191,0.163116,3.52225,0.0,0.0,False,False,两份足迹之外,True,True,True,False,False,False,True,True,True,True,False,False
+7,False,12,216,A,192,192,0.186951,12.57946,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+7,False,12,217,Q,193,193,0.846842,150.22506,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+7,False,12,219,C,195,195,0.111918,1.05584,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,True,False,False,False
+7,False,12,226,K,202,202,0.576524,117.48542,0.0,0.118929,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+3v1,True,12,241,T,217,217,0.63173,81.05582,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+3v1,True,12,244,R,220,220,0.580038,157.92407,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+3v1,False,12,246,S,222,222,0.233764,21.94727,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+3v1,False,12,255,R,231,231,0.241895,65.83286,0.0,0.0,True,False,两份足迹之外,True,True,True,True,True,True,True,True,False,False,False,False
+3v1,False,12,258,A,234,234,0.395175,49.0599,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4v1,True,12,521,R,497,497,0.401088,103.20138,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4v1,False,12,531,R,507,507,0.249067,59.95677,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4v1,True,12,534,E,510,510,0.365598,80.38925,0.0,0.0,True,True,两份足迹之外,True,True,True,True,True,True,True,True,True,True,True,True
+4v1,False,12,545,E,521,521,0.732437,144.38256,0.0,0.0,True,,两份足迹之外,True,True,True,True,True,True,,,,,,
+4v1,False,12,546,P,522,522,0.330406,43.52493,0.0,0.0,True,,两份足迹之外,True,True,True,True,True,True,,,,,,
+4v1,False,12,557,Q,533,533,0.517339,102.49245,0.0,0.0,True,,两份足迹之外,True,True,True,True,True,True,,,,,,

@@ -1,0 +1,76 @@
+EGFR_A__VHH_caplacizumab:
+  input: EGFR_A__VHH_caplacizumab_precursor.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_SEQ:
+      true:
+      - select: sel('A') or sel('H/*/[1-22,24-37,39-75,77-86]')
+    C_CRD:
+      true:
+      - select: sel('A/*/*/[N,CA,C,O]')
+    C_CRDGRP:
+      1:
+      - select: sel('H/*/*/[N,CA,C,O]') and not has_nan_coord()
+    C_CATH:
+      2.60.40:
+      - select: sel('H')
+    C_HOT:
+      true:
+      - select: sel('A/*/74/NE2') or sel('A/*/99/NE2')
+EGFR_A__VHH_ozoralizumab:
+  input: EGFR_A__VHH_ozoralizumab_precursor.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_SEQ:
+      true:
+      - select: sel('A') or sel('H/*/[1-22,24-37,39-75,77-86]')
+    C_CRD:
+      true:
+      - select: sel('A/*/*/[N,CA,C,O]')
+    C_CRDGRP:
+      1:
+      - select: sel('H/*/*/[N,CA,C,O]') and not has_nan_coord()
+    C_CATH:
+      2.60.40:
+      - select: sel('H')
+    C_HOT:
+      true:
+      - select: sel('A/*/74/NE2') or sel('A/*/99/NE2')
+EGFR_A__VHH_vobarilizumab:
+  input: EGFR_A__VHH_vobarilizumab_precursor.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_SEQ:
+      true:
+      - select: sel('A') or sel('H/*/[1-22,24-37,39-75,77-86]')
+    C_CRD:
+      true:
+      - select: sel('A/*/*/[N,CA,C,O]')
+    C_CRDGRP:
+      1:
+      - select: sel('H/*/*/[N,CA,C,O]') and not has_nan_coord()
+    C_CATH:
+      2.60.40:
+      - select: sel('H')
+    C_HOT:
+      true:
+      - select: sel('A/*/74/NE2') or sel('A/*/99/NE2')
+EGFR_A__h-NbBCII10:
+  input: EGFR_A__h-NbBCII10_precursor.cif
+  input_as_annotated_cif: true
+  conditions:
+    C_SEQ:
+      true:
+      - select: sel('A') or sel('H/*/[1-22,24-37,39-75,77-86]')
+    C_CRD:
+      true:
+      - select: sel('A/*/*/[N,CA,C,O]')
+    C_CRDGRP:
+      1:
+      - select: sel('H/*/*/[N,CA,C,O]') and not has_nan_coord()
+    C_CATH:
+      2.60.40:
+      - select: sel('H')
+    C_HOT:
+      true:
+      - select: sel('A/*/74/NE2') or sel('A/*/99/NE2')

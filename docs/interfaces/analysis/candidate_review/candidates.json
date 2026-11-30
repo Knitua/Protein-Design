@@ -1,0 +1,5780 @@
+{
+  "instance": "6ARU_ASU",
+  "explorationProbeRadius": 12,
+  "accession": "P00533-1",
+  "chain": "A",
+  "reviewed": "2026-11-30",
+  "title": "表位与热点选择",
+  "intro": "1、2 是两份抗体复合物各自的接触面，A 是两者的交集。3 来自天然 EGF 的结合面，4 来自对 6ARU 整个已解析胞外表面的比较。编号仅用于识别候选。",
+  "official": "https://aiprotein.sjtu.edu.cn/?lang=zh",
+  "discussion": "候选 3 检验 I 域的天然配体界面能否用于 VHH 结合。候选 4 检验能否从 EgA1 已接触的边缘向外延伸。这两种假设分别保留亲和力和结合姿态的不确定性。 已有 UniProt 335–535 裁剪对候选 3 的覆盖为 0/17，对候选 4 为 19/20，缺 P332。两者在生成前都需复核裁剪。",
+  "question": "本项目为什么选择这些表位和热点？哪些证据支持，哪些地方仍不确定？",
+  "pdb_file": "analysis/glycan_scenarios/receptor.pdb",
+  "historical": "A 面的当前种子为 Q408、H433。此前按两份界面的残基埋藏面积另行排序，得到备选 Q408、S442，记录于全靶点分析归档。候选 1、2 各自的种子留待讨论。首轮探索候选 3（II 域）和 4（IV 域）分别存为 3v1、4v1。",
+  "comparison": "各档半径分别统计可接近的残基，分母为当档有计算结果的位点。原始糖与补充糖的遮蔽率取自 03.4 的两套状态；03.5 的探针结果使用各自实验可见的糖。所有候选的位置均按 UniProt 映射到 6ARU A 链，叠色只代表位点位置。 两个候选的足迹共享较少时，VHH 仍可能因体积或接近方向而互相竞争。探索面的“新”仅指本轮新增的假设。",
+  "sources": {
+    "aru": [
+      "6ARU · 西妥昔单抗突变体 Fab",
+      "https://www.rcsb.org/structure/6ARU"
+    ],
+    "krl": [
+      "4KRL · 7D12",
+      "https://www.rcsb.org/structure/4KRL"
+    ],
+    "c09": [
+      "3C09 · Matuzumab",
+      "https://www.rcsb.org/structure/3C09"
+    ],
+    "kro": [
+      "4KRO · EgA1",
+      "https://www.rcsb.org/structure/4KRO"
+    ],
+    "nb": [
+      "Schmitz 等 · VHH 结合机制",
+      "https://doi.org/10.1016/j.str.2013.05.008"
+    ],
+    "om4": [
+      "7OM4 · EgB4",
+      "https://www.rcsb.org/structure/7OM4"
+    ],
+    "egb": [
+      "EgB4 结构与无配体结合实验",
+      "https://doi.org/10.1186/s12860-022-00412-x"
+    ],
+    "watson": [
+      "Watson 等 · EGFR 构象与 VHH 分组",
+      "https://doi.org/10.1016/j.jbc.2025.110374"
+    ],
+    "ivo": [
+      "1IVO · EGF–EGFR 二聚体",
+      "https://www.rcsb.org/structure/1IVO"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "1",
+      "short": "6ARU · Fab",
+      "name": "西妥昔单抗突变体 Fab 的完整接触面",
+      "domain": "III 域",
+      "group": "文献候选",
+      "color": "#356ca7",
+      "basis": "6ARU · Fab（非对称单元）",
+      "role": "文献候选",
+      "anchors": [],
+      "locus": "6ARU_ASU",
+      "reason": "从赛题参考复合物出发，先看 Fab 实际接触了受体的哪些位置。保留完整接触面，可以看到向 7D12 接触区以外延伸的部分。",
+      "support": "按 4.5 Å 重原子阈值，Fab 接触 24 个 EGFR 残基，其中 6 个也接触 7D12，另有 18 个只在 6ARU 的这次比较中达到阈值。",
+      "limit": "Fab 的大小和结合姿态与 VHH 有差别。24 个位置界定了实验结构中的接触范围，各位点对亲和力的贡献仍待判断。",
+      "source": [
+        "aru",
+        "krl"
+      ],
+      "footprint": [
+        373,
+        374,
+        377,
+        406,
+        408,
+        432,
+        433,
+        435,
+        436,
+        439,
+        441,
+        442,
+        462,
+        464,
+        465,
+        467,
+        489,
+        490,
+        491,
+        492,
+        493,
+        495,
+        496,
+        497
+      ],
+      "normal": [
+        0.2523766,
+        0.0949592,
+        0.9629584
+      ],
+      "anchorNote": "待讨论"
+    },
+    {
+      "id": "2",
+      "short": "4KRL · 7D12",
+      "name": "7D12 VHH 的完整接触面",
+      "domain": "III 域",
+      "group": "文献候选",
+      "color": "#c96d42",
+      "basis": "4KRL · 7D12 VHH",
+      "role": "文献候选",
+      "anchors": [],
+      "locus": "4KRL",
+      "reason": "7D12 提供 VHH 结合 EGFR 的实验证据。单独看这份足迹，可以识别 7D12 在共同区之外接触的另一侧受体表面。",
+      "support": "按相同阈值，7D12 接触 12 个 EGFR 残基。其中 6 个为两结构共有；L349、H370、L372、D379、F381、T382 这 6 位仅在 4KRL 中达到阈值。",
+      "limit": "4KRL 用于解析结合界面的受体主要覆盖 III 域。pH 6.0 是该结构的结晶条件；新 VHH 在此 pH 的亲和力需要实测。",
+      "source": [
+        "krl",
+        "nb"
+      ],
+      "footprint": [
+        349,
+        370,
+        372,
+        373,
+        374,
+        377,
+        379,
+        381,
+        382,
+        408,
+        433,
+        442
+      ],
+      "normal": [
+        0.3960657,
+        0.0154728,
+        0.9180918
+      ],
+      "anchorNote": "待讨论"
+    },
+    {
+      "id": "3",
+      "short": "I 域 · EGF 接触面",
+      "name": "I 域的天然 EGF 接触面",
+      "domain": "I 域",
+      "group": "配体结构支持的探索候选",
+      "color": "#6370af",
+      "role": "配体接触面",
+      "basis": "1IVO · EGF 与受体 I 域",
+      "locus": "EGF_I",
+      "anchors": [
+        39,
+        114
+      ],
+      "source": [
+        "ivo",
+        "aru"
+      ],
+      "reason": "这个位置有天然蛋白结合的直接结构证据，与候选 1、2 的受体接触位点没有交集。我们选择它来检验 VHH 能否利用 I 域的这块表面。",
+      "support": "1IVO 中 EGF 接触 I 域的 17 个残基，均能映射到 6ARU。按 I 域共同的 157 个 Cα 叠合后，这 17 位的 Cα RMSD 为 0.53 Å。T39 与 E114 的侧链均接触 EGF，在 6ARU 中也有暴露。",
+      "limit": "1IVO 的结合伙伴是 EGF。几何叠合支持位点映射，VHH 的进入方向、EGF 竞争性和亲和力还需独立验证。现有糖模型只含部分糖链。",
+      "footprint": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        46,
+        53,
+        69,
+        92,
+        93,
+        113,
+        114,
+        122,
+        123,
+        125
+      ],
+      "normal": [
+        0.77429,
+        0.6109733,
+        0.1648838
+      ],
+      "distance": 14.334,
+      "anchorNote": "Cα 间距 14.33 Å"
+    },
+    {
+      "id": "4",
+      "short": "E421 · EgA1 邻区",
+      "name": "III 域 E421 向 IV 域延伸的表面",
+      "domain": "以 III 域为主，触及 II、IV 域",
+      "group": "全表面比较后的探索候选",
+      "color": "#9a7836",
+      "role": "已知 VHH 足迹边缘",
+      "basis": "6ARU 外表面扫描 · 4KRO 邻接证据",
+      "locus": "E421_window",
+      "surfaceWindow": {
+        "center": 421,
+        "width_A": 14
+      },
+      "anchors": [
+        424,
+        533
+      ],
+      "source": [
+        "aru",
+        "kro",
+        "nb",
+        "ivo"
+      ],
+      "reason": "在保留已知 VHH 结合先例的同时，探索其接触面外侧。与旧 II 域面、旧 IV 域侧面和其他外表面窗口相比，E421 邻域同时具有可追溯的 VHH 接触边缘、较大的可探索侧链表面和两种环境中的坐标支持。",
+      "support": "以 E421 为中心，沿 6ARU 表面取 14 Å 邻域，共 20 位。P332、K399、E424 属于 4KRO 的 EgA1 接触区，其余 17 位在本轮比较的五个抗体及 EGF 足迹之外。1IVO 有其中 19 位的坐标。E424 可标出已知边缘，R533 可标出 IV 域一侧的探索方向。",
+      "limit": "目前没有 VHH 横跨这整个区域的实验结构。靠近 N413 的 R414、T415 在糖模型中有部分遮蔽。缩小或扩大表面窗口会改变边界和排序，膜环境与生理糖链仍有不确定性。",
+      "footprint": [
+        332,
+        390,
+        393,
+        396,
+        397,
+        399,
+        414,
+        415,
+        416,
+        421,
+        422,
+        424,
+        447,
+        451,
+        452,
+        518,
+        519,
+        521,
+        533,
+        534
+      ],
+      "normal": [
+        -0.1697959,
+        -0.5307755,
+        -0.8303293
+      ],
+      "distance": 12.855,
+      "anchorNote": "Cα 间距 12.86 Å"
+    },
+    {
+      "id": "A",
+      "short": "6ARU ∩ 4KRL",
+      "name": "6ARU 与 4KRL 的共同接触面",
+      "domain": "III 域",
+      "group": "文献表位交集",
+      "color": "#794781",
+      "basis": "6ARU 与 4KRL 的共同接触残基",
+      "role": "共同接触面",
+      "anchors": [
+        408,
+        433
+      ],
+      "locus": "6ARU_4KRL_intersection",
+      "reason": "A 批次采用 Q408、H433 作为局部采样种子。两个位点均在 Fab 和 7D12 的共同接触面内，H433 的侧链在 6ARU 中暴露。",
+      "support": "两份实验结构在 4.5 Å 内共同接触 P373、V374、R377、Q408、H433 和 S442。四种框架的 A 批次输入均标记 Q408-NE2、H433-NE2，对应裁剪 CIF 的 A 链 74、99。",
+      "limit": "两份结构支持这六个位点参与接触。每个位点对结合能的贡献，以及仅围绕共同区设计的 VHH 能否获得所需亲和力，仍需验证。",
+      "source": [
+        "aru",
+        "krl"
+      ],
+      "footprint": [
+        373,
+        374,
+        377,
+        408,
+        433,
+        442
+      ],
+      "normal": [
+        0.3766674,
+        -0.2080998,
+        0.9026717
+      ],
+      "distance": 14.542,
+      "anchorNote": "Cα 间距 14.54 Å"
+    },
+    {
+      "id": "5",
+      "name": "Matuzumab 结合面",
+      "domain": "III 域",
+      "group": "后续讨论",
+      "color": "#9b5888",
+      "basis": "3C09 · Fab",
+      "anchors": [
+        478,
+        484
+      ],
+      "role": "后续讨论",
+      "reason": "这份 Fab 复合物提供 III 域另一处结合面，可与前两个文献候选比较同域内不同的结合方向。",
+      "support": "3C09 直接给出了 Matuzumab Fab 的接触足迹，K478、S484 均在其中。两种环境的逐尺度结果可在此候选下对照。",
+      "limit": "直接观察到的结合伙伴是 Fab。候选 VHH 的接近方向仍需独立检查，且部分残基也在 EgA1 的足迹内。",
+      "source": [
+        "c09"
+      ],
+      "short": "Matuzumab",
+      "locus": "3C09",
+      "footprint": [
+        454,
+        455,
+        457,
+        458,
+        460,
+        472,
+        473,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        490
+      ],
+      "normal": [
+        -0.8974863,
+        -0.1966347,
+        0.3947825
+      ],
+      "distance": 9.103,
+      "anchorNote": "Cα 间距 9.10 Å"
+    },
+    {
+      "id": "6",
+      "name": "EgA1 结合沟槽",
+      "domain": "II/III 域交界",
+      "group": "后续讨论",
+      "color": "#248780",
+      "basis": "4KRO · EgA1 VHH",
+      "anchors": [
+        316,
+        334
+      ],
+      "role": "后续讨论",
+      "reason": "这里提供一种有 VHH 先例的结合几何。沟槽跨越结构域边界，与单独盯着 III 域表面提出的是不同假设。",
+      "support": "在 4KRO 中仅统计受体 A 与 EgA1 B 的接触，排除同一晶体中的西妥昔单抗 Fab。Y316 与 R334 是接触区中靠近 II/III 接缝的两个定位种子。",
+      "limit": "沟槽随域间取向变化。种子各自可达，不能说明整条 VHH 在两种构象中都能沿相同方向进入。",
+      "source": [
+        "kro",
+        "nb",
+        "watson"
+      ],
+      "short": "EgA1",
+      "locus": "4KRO",
+      "footprint": [
+        316,
+        318,
+        332,
+        334,
+        363,
+        364,
+        399,
+        400,
+        424,
+        425,
+        427,
+        429,
+        454,
+        455,
+        457,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484
+      ],
+      "normal": [
+        -0.6316609,
+        -0.4649385,
+        0.6203521
+      ],
+      "distance": 8.12,
+      "anchorNote": "Cα 间距 8.12 Å"
+    },
+    {
+      "id": "7",
+      "name": "EgB4 结合的受体顶面",
+      "domain": "I 域顶部 / I–II 交界",
+      "group": "后续讨论",
+      "color": "#b36d32",
+      "basis": "7OM4 · EgB4 VHH",
+      "anchors": [],
+      "role": "后续讨论",
+      "reason": "这条路线可以检验一个与比赛直接相关的问题：避开经典 EGF 竞争面，是否也能获得结合人 EGFR 的 VHH。",
+      "support": "7OM4 显示 EgB4 与 EGF 能共存。原研究也在无 EGF 的条件下通过体积排阻色谱观察到 EgB4 与受体结合。",
+      "limit": "复合物分辨率为 6.0 Å，侧链朝向来自模型。着色为区域定位用的模型邻域，逐残基能量贡献尚不清楚，暂缓指定热点。",
+      "source": [
+        "om4",
+        "egb"
+      ],
+      "short": "EgB4",
+      "locus": "7OM4",
+      "footprint": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        173,
+        174,
+        176,
+        177,
+        178,
+        180,
+        196,
+        197,
+        198,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        219,
+        226
+      ],
+      "normal": [
+        0.4604156,
+        0.1151387,
+        -0.8802048
+      ],
+      "anchorNote": "仅定位区域，逐位证据待复核"
+    },
+    {
+      "id": "3v1",
+      "name": "II 域开放表面",
+      "domain": "II 域",
+      "group": "首轮存档",
+      "color": "#6370af",
+      "basis": "同一外部探针的接触面",
+      "anchors": [
+        241,
+        244
+      ],
+      "role": "首轮存档",
+      "center": [
+        8,
+        -8,
+        7
+      ],
+      "domainRange": [
+        190,
+        333
+      ],
+      "reason": "这里提出的是一个可检验的新方向：同一颗外部探针能同时接近一簇暴露残基，而且这簇位点与本轮已对照的抗体和 EGF 足迹分开。",
+      "support": "T241 和 R244 的侧链在 6ARU 中暴露，周围多个残基朝向同一外部空间。各观察尺度的结果见下表。",
+      "limit": "该局部缺少本轮核对到的 VHH 结合坐标。静态糖模型覆盖有限；表面开放只能支持尝试，仍需测定是否结合。",
+      "source": [
+        "aru",
+        "ivo"
+      ],
+      "short": "旧 3 · II 域开放面",
+      "locus": "domain_II_open",
+      "archivedFootprint": [
+        241,
+        244,
+        246,
+        255,
+        258
+      ],
+      "footprint": [
+        241,
+        244,
+        246,
+        255,
+        258
+      ],
+      "normal": [
+        -0.4638467,
+        -0.8031287,
+        0.3739391
+      ],
+      "distance": 8.757,
+      "anchorNote": "Cα 间距 8.76 Å"
+    },
+    {
+      "id": "4v1",
+      "name": "IV 域侧面",
+      "domain": "IV 域",
+      "group": "首轮存档",
+      "color": "#9a7836",
+      "basis": "同一外部探针的接触面",
+      "anchors": [
+        521,
+        534
+      ],
+      "role": "首轮存档",
+      "center": [
+        34,
+        54,
+        27
+      ],
+      "domainRange": [
+        506,
+        645
+      ],
+      "reason": "加入一个完全移出 III 域的候选，用来考察在另一段胞外骨架上能否获得结合。R521 与 E534 在两套环境中均可评价。",
+      "support": "R521、R531、E534 朝向同一外部空间。两份结构均可评价这三个位点，1IVO 对该候选其余三个位点缺少坐标。",
+      "limit": "邻近的标准序列 N540 在 6ARU 中为 Lys，已从候选位点中排除。1IVO 缺少该区域的部分坐标；现有模型也没有给出细胞膜对实际结合姿态的限制。",
+      "source": [
+        "aru",
+        "ivo"
+      ],
+      "short": "旧 4 · IV 域侧面",
+      "locus": "domain_IV_side",
+      "archivedFootprint": [
+        521,
+        531,
+        534,
+        545,
+        546,
+        557
+      ],
+      "footprint": [
+        521,
+        531,
+        534,
+        545,
+        546,
+        557
+      ],
+      "normal": [
+        0.9404401,
+        0.0837524,
+        -0.3294815
+      ],
+      "distance": 4.372,
+      "anchorNote": "Cα 间距 4.37 Å"
+    }
+  ],
+  "additionalIds": [
+    "5",
+    "6",
+    "7",
+    "3v1",
+    "4v1"
+  ],
+  "additionalTitle": "其他候选与首轮存档",
+  "previousIds": {
+    "B": "5",
+    "C": "6",
+    "D": "7",
+    "E": "3v1",
+    "F": "4v1"
+  },
+  "explorationMethod": "候选 3 从 1IVO 受体 A 链与 EGF C 链的 4.5 Å 重原子接触清单中取 I 域。候选 4 在 6ARU 的外侧水可及表面沿网格边扫描 529 个残基中心，每个中心取 10、14、18 Å 三种沿表面的距离，共 1,587 个局部窗口。每个窗口保留在网格上贡献至少 4 Å² 的残基。14 Å 组有 80 个窗口兼有 4KRL 或 4KRO 接触位点、且超过半数位点位于本轮六份足迹之外。在这组里，E421 窗口的非参考位点侧链在补充糖模型下保留的局部网格面积最大。再比较糖模型、两结构共有坐标与邻域大小的影响后纳入本轮。沿表面的窗口距离仅用于圈定区域。12 Å 球属于早期 3v1、4v1 使用的取样方法。 用 0.6 Å 网格复核后，E421 区域与原网格的 20 位中有 17 位相同，两个定位种子均保留。",
+  "surfaceReview": {
+    "refined_grid_check": {
+      "grid_A": 0.6,
+      "windows": [
+        {
+          "center": 325,
+          "domain": "II",
+          "width_A": 14,
+          "footprint": "266 267 268 279 280 281 283 285 293 294 302 303 304 316 318 320 321 323 325 327 328",
+          "residues": 21,
+          "area_A2": 692.82,
+          "unassigned_to_references": 19,
+          "new_side_free_native_A2": 515.96,
+          "new_side_free_augmented_A2": 515.96,
+          "native_occluded_pct": 0.0,
+          "augmented_occluded_pct": 0.0,
+          "median_rsasa": 0.337,
+          "observed_in_1IVO": 19,
+          "6ARU_ASU": 0,
+          "4KRL": 0,
+          "3C09": 0,
+          "4KRO": 2,
+          "7OM4": 0,
+          "EGF": 0
+        },
+        {
+          "center": 421,
+          "domain": "III",
+          "width_A": 14,
+          "footprint": "332 393 396 397 399 414 415 416 418 421 422 424 451 452 454 519 521 523 533 534",
+          "residues": 20,
+          "area_A2": 733.78,
+          "unassigned_to_references": 16,
+          "new_side_free_native_A2": 614.98,
+          "new_side_free_augmented_A2": 614.98,
+          "native_occluded_pct": 0.73,
+          "augmented_occluded_pct": 0.73,
+          "median_rsasa": 0.332,
+          "observed_in_1IVO": 19,
+          "6ARU_ASU": 0,
+          "4KRL": 0,
+          "3C09": 1,
+          "4KRO": 4,
+          "7OM4": 0,
+          "EGF": 0
+        },
+        {
+          "center": 555,
+          "domain": "IV",
+          "width_A": 14,
+          "footprint": "330 521 526 530 531 532 533 534 540 546 551 552 553 554 555 556 557 558 559 560 574",
+          "residues": 21,
+          "area_A2": 841.97,
+          "unassigned_to_references": 21,
+          "new_side_free_native_A2": 710.69,
+          "new_side_free_augmented_A2": 710.69,
+          "native_occluded_pct": 0.0,
+          "augmented_occluded_pct": 0.0,
+          "median_rsasa": 0.398,
+          "observed_in_1IVO": 7,
+          "6ARU_ASU": 0,
+          "4KRL": 0,
+          "3C09": 0,
+          "4KRO": 0,
+          "7OM4": 0,
+          "EGF": 0
+        }
+      ]
+    },
+    "receptor_CA": 609,
+    "surface_centers": 529,
+    "mesh_step_A": 0.8,
+    "water_radius_A": 1.4,
+    "geodesic_windows_A": [
+      10,
+      14,
+      18
+    ],
+    "min_drawn_area_A2": 4.0,
+    "windows": 1587,
+    "EGF_I": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      46,
+      53,
+      69,
+      92,
+      93,
+      113,
+      114,
+      122,
+      123,
+      125
+    ],
+    "domain_I_mapping": {
+      "fit_CA": 157,
+      "domain_I_CA_RMSD": 0.648,
+      "footprint_CA_RMSD": 0.531,
+      "transferred_EGF_other_domain_residues_under_2A": []
+    },
+    "E421_sensitivity": {
+      "10": {
+        "compared": 56,
+        "rank": null,
+        "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+      },
+      "14": {
+        "compared": 80,
+        "rank": 1,
+        "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+      },
+      "18": {
+        "compared": 115,
+        "rank": 8,
+        "comparison": "有 4KRL 或 4KRO 接触位点，且过半位点在本轮比对足迹之外"
+      }
+    },
+    "compared_regions": {
+      "EGF_I": {
+        "sites": [
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          46,
+          53,
+          69,
+          92,
+          93,
+          113,
+          114,
+          122,
+          123,
+          125
+        ],
+        "common_CA": 17,
+        "local_CA_RMSD": 0.443,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            17,
+            16,
+            15,
+            15,
+            15,
+            15
+          ],
+          "1IVO": [
+            14,
+            11,
+            6,
+            4,
+            4,
+            1
+          ]
+        }
+      },
+      "3v1": {
+        "sites": [
+          241,
+          244,
+          246,
+          255,
+          258
+        ],
+        "common_CA": 5,
+        "local_CA_RMSD": 0.496,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "1IVO": [
+            5,
+            5,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      },
+      "4v1": {
+        "sites": [
+          521,
+          531,
+          534,
+          545,
+          546,
+          557
+        ],
+        "common_CA": 3,
+        "local_CA_RMSD": 0.35,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "1IVO": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "window_421": {
+        "sites": [
+          332,
+          390,
+          393,
+          396,
+          397,
+          399,
+          414,
+          415,
+          416,
+          421,
+          422,
+          424,
+          447,
+          451,
+          452,
+          518,
+          519,
+          521,
+          533,
+          534
+        ],
+        "common_CA": 19,
+        "local_CA_RMSD": 0.459,
+        "weighted_residue_shielding_pct": {
+          "original": 2.24,
+          "augmented": 2.24
+        },
+        "probes": {
+          "6ARU": [
+            20,
+            20,
+            16,
+            15,
+            12,
+            8
+          ],
+          "1IVO": [
+            19,
+            19,
+            15,
+            15,
+            13,
+            12
+          ]
+        }
+      },
+      "window_325": {
+        "sites": [
+          266,
+          267,
+          268,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          283,
+          285,
+          293,
+          294,
+          302,
+          303,
+          304,
+          316,
+          318,
+          320,
+          321,
+          323,
+          325,
+          327,
+          328
+        ],
+        "common_CA": 22,
+        "local_CA_RMSD": 2.533,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            24,
+            20,
+            18,
+            13,
+            12,
+            11
+          ],
+          "1IVO": [
+            22,
+            21,
+            17,
+            13,
+            10,
+            9
+          ]
+        }
+      },
+      "window_555": {
+        "sites": [
+          330,
+          526,
+          530,
+          531,
+          532,
+          533,
+          534,
+          540,
+          546,
+          551,
+          552,
+          553,
+          554,
+          555,
+          556,
+          557,
+          558,
+          559,
+          560,
+          574
+        ],
+        "common_CA": 6,
+        "local_CA_RMSD": 1.046,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            20,
+            20,
+            16,
+            15,
+            13,
+            11
+          ],
+          "1IVO": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            5
+          ]
+        }
+      },
+      "window_387": {
+        "sites": [
+          353,
+          373,
+          376,
+          377,
+          378,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390,
+          391,
+          409,
+          410,
+          411,
+          412,
+          413,
+          414
+        ],
+        "common_CA": 18,
+        "local_CA_RMSD": 0.523,
+        "weighted_residue_shielding_pct": {
+          "original": 10.54,
+          "augmented": 10.54
+        },
+        "probes": {
+          "6ARU": [
+            18,
+            18,
+            15,
+            12,
+            10,
+            10
+          ],
+          "1IVO": [
+            18,
+            16,
+            13,
+            12,
+            12,
+            11
+          ]
+        }
+      },
+      "window_241": {
+        "sites": [
+          105,
+          141,
+          209,
+          211,
+          224,
+          229,
+          230,
+          240,
+          241,
+          242,
+          243,
+          244,
+          246,
+          247,
+          248,
+          249,
+          255,
+          258
+        ],
+        "common_CA": 18,
+        "local_CA_RMSD": 1.19,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            18,
+            17,
+            16,
+            15,
+            13,
+            12
+          ],
+          "1IVO": [
+            18,
+            18,
+            13,
+            11,
+            11,
+            9
+          ]
+        }
+      },
+      "window_244": {
+        "sites": [
+          233,
+          243,
+          244,
+          245,
+          246,
+          247,
+          257,
+          258,
+          259,
+          261
+        ],
+        "common_CA": 10,
+        "local_CA_RMSD": 0.556,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 0.0
+        },
+        "probes": {
+          "6ARU": [
+            10,
+            10,
+            10,
+            9,
+            8,
+            8
+          ],
+          "1IVO": [
+            10,
+            9,
+            6,
+            6,
+            6,
+            5
+          ]
+        }
+      },
+      "window_521": {
+        "sites": [
+          393,
+          396,
+          414,
+          415,
+          416,
+          421,
+          422,
+          447,
+          451,
+          452,
+          507,
+          518,
+          519,
+          520,
+          521,
+          531,
+          532,
+          533,
+          534
+        ],
+        "common_CA": 19,
+        "local_CA_RMSD": 1.343,
+        "weighted_residue_shielding_pct": {
+          "original": 2.55,
+          "augmented": 2.55
+        },
+        "probes": {
+          "6ARU": [
+            19,
+            19,
+            15,
+            15,
+            12,
+            10
+          ],
+          "1IVO": [
+            19,
+            19,
+            15,
+            15,
+            15,
+            14
+          ]
+        }
+      },
+      "window_534": {
+        "sites": [
+          451,
+          507,
+          509,
+          518,
+          519,
+          520,
+          521,
+          531,
+          532,
+          533,
+          534,
+          536,
+          537,
+          538,
+          540,
+          546,
+          557
+        ],
+        "common_CA": 12,
+        "local_CA_RMSD": 1.621,
+        "weighted_residue_shielding_pct": {
+          "original": 0.0,
+          "augmented": 1.82
+        },
+        "probes": {
+          "6ARU": [
+            17,
+            17,
+            16,
+            16,
+            14,
+            13
+          ],
+          "1IVO": [
+            12,
+            12,
+            11,
+            11,
+            11,
+            11
+          ]
+        }
+      }
+    },
+    "probe_radii_A": [
+      1.4,
+      3,
+      6,
+      9,
+      12,
+      15
+    ]
+  },
+  "referenceComparison": {
+    "threshold_A": 4.5,
+    "first": "6ARU_ASU",
+    "second": "4KRL",
+    "shared": [
+      373,
+      374,
+      377,
+      408,
+      433,
+      442
+    ],
+    "firstOnly": [
+      406,
+      432,
+      435,
+      436,
+      439,
+      441,
+      462,
+      464,
+      465,
+      467,
+      489,
+      490,
+      491,
+      492,
+      493,
+      495,
+      496,
+      497
+    ],
+    "secondOnly": [
+      349,
+      370,
+      372,
+      379,
+      381,
+      382
+    ]
+  },
+  "comparisonView": {
+    "title": "6ARU / 4KRL 对照",
+    "focusId": "1",
+    "regions": [
+      {
+        "label": "仅 6ARU",
+        "sites": [
+          406,
+          432,
+          435,
+          436,
+          439,
+          441,
+          462,
+          464,
+          465,
+          467,
+          489,
+          490,
+          491,
+          492,
+          493,
+          495,
+          496,
+          497
+        ],
+        "color": "#356ca7"
+      },
+      {
+        "label": "共同接触",
+        "sites": [
+          373,
+          374,
+          377,
+          408,
+          433,
+          442
+        ],
+        "color": "#794781"
+      },
+      {
+        "label": "仅 4KRL",
+        "sites": [
+          349,
+          370,
+          372,
+          379,
+          381,
+          382
+        ],
+        "color": "#c96d42"
+      }
+    ]
+  },
+  "overlaps": [
+    {
+      "first": "1",
+      "second": "2",
+      "sites": [
+        373,
+        374,
+        377,
+        408,
+        433,
+        442
+      ]
+    },
+    {
+      "first": "1",
+      "second": "A",
+      "sites": [
+        373,
+        374,
+        377,
+        408,
+        433,
+        442
+      ]
+    },
+    {
+      "first": "1",
+      "second": "5",
+      "sites": [
+        490
+      ]
+    },
+    {
+      "first": "2",
+      "second": "A",
+      "sites": [
+        373,
+        374,
+        377,
+        408,
+        433,
+        442
+      ]
+    },
+    {
+      "first": "4",
+      "second": "6",
+      "sites": [
+        332,
+        399,
+        424
+      ]
+    },
+    {
+      "first": "4",
+      "second": "4v1",
+      "sites": [
+        521,
+        534
+      ]
+    },
+    {
+      "first": "5",
+      "second": "6",
+      "sites": [
+        454,
+        455,
+        457,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484
+      ]
+    }
+  ],
+  "records": {
+    "373": {
+      "position": 373,
+      "aa": "P",
+      "auth": "349",
+      "label": "349",
+      "rsasa": 0.32101,
+      "sidechain": 47.04718,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "374": {
+      "position": 374,
+      "aa": "V",
+      "auth": "350",
+      "label": "350",
+      "rsasa": 0.198811,
+      "sidechain": 29.43594,
+      "native": 0.318364,
+      "augmented": 0.318364,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "377": {
+      "position": 377,
+      "aa": "R",
+      "auth": "353",
+      "label": "353",
+      "rsasa": 0.597517,
+      "sidechain": 134.10909,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "406": {
+      "position": 406,
+      "aa": "L",
+      "auth": "382",
+      "label": "382",
+      "rsasa": 0.050068,
+      "sidechain": 10.06357,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "408": {
+      "position": 408,
+      "aa": "Q",
+      "auth": "384",
+      "label": "384",
+      "rsasa": 0.352862,
+      "sidechain": 68.67935,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "432": {
+      "position": 432,
+      "aa": "Q",
+      "auth": "408",
+      "label": "408",
+      "rsasa": 0.164659,
+      "sidechain": 35.03561,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "433": {
+      "position": 433,
+      "aa": "H",
+      "auth": "409",
+      "label": "409",
+      "rsasa": 0.659037,
+      "sidechain": 99.28873,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "435": {
+      "position": 435,
+      "aa": "Q",
+      "auth": "411",
+      "label": "411",
+      "rsasa": 0.390046,
+      "sidechain": 83.88055,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "436": {
+      "position": 436,
+      "aa": "F",
+      "auth": "412",
+      "label": "412",
+      "rsasa": 0.157819,
+      "sidechain": 36.98361,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "439": {
+      "position": 439,
+      "aa": "A",
+      "auth": "415",
+      "label": "415",
+      "rsasa": 0.046219,
+      "sidechain": 5.28337,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "441": {
+      "position": 441,
+      "aa": "V",
+      "auth": "417",
+      "label": "417",
+      "rsasa": 0.240022,
+      "sidechain": 41.76381,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "442": {
+      "position": 442,
+      "aa": "S",
+      "auth": "418",
+      "label": "418",
+      "rsasa": 0.431413,
+      "sidechain": 47.44889,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "共同接触",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "462": {
+      "position": 462,
+      "aa": "I",
+      "auth": "438",
+      "label": "438",
+      "rsasa": 0.137927,
+      "sidechain": 27.17163,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "464": {
+      "position": 464,
+      "aa": "S",
+      "auth": "440",
+      "label": "440",
+      "rsasa": 0.197895,
+      "sidechain": 30.67379,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "465": {
+      "position": 465,
+      "aa": "G",
+      "auth": "441",
+      "label": "441",
+      "rsasa": 0.257849,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "467": {
+      "position": 467,
+      "aa": "K",
+      "auth": "443",
+      "label": "443",
+      "rsasa": 0.544298,
+      "sidechain": 115.90886,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "489": {
+      "position": 489,
+      "aa": "K",
+      "auth": "465",
+      "label": "465",
+      "rsasa": 0.463086,
+      "sidechain": 107.57468,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "490": {
+      "position": 490,
+      "aa": "I",
+      "auth": "466",
+      "label": "466",
+      "rsasa": 0.296625,
+      "sidechain": 24.40415,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "491": {
+      "position": 491,
+      "aa": "I",
+      "auth": "467",
+      "label": "467",
+      "rsasa": 0.394625,
+      "sidechain": 74.21882,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "492": {
+      "position": 492,
+      "aa": "S",
+      "auth": "468",
+      "label": "468",
+      "rsasa": 0.615946,
+      "sidechain": 64.58987,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "493": {
+      "position": 493,
+      "aa": "N",
+      "auth": "469",
+      "label": "469",
+      "rsasa": 0.193079,
+      "sidechain": 8.73435,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "495": {
+      "position": 495,
+      "aa": "G",
+      "auth": "471",
+      "label": "471",
+      "rsasa": 0.320186,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "496": {
+      "position": 496,
+      "aa": "E",
+      "auth": "472",
+      "label": "472",
+      "rsasa": 0.47819,
+      "sidechain": 98.67161,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "497": {
+      "position": 497,
+      "aa": "N",
+      "auth": "473",
+      "label": "473",
+      "rsasa": 0.633782,
+      "sidechain": 117.08429,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "仅 6ARU",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "349": {
+      "position": 349,
+      "aa": "L",
+      "auth": "325",
+      "label": "325",
+      "rsasa": 0.615387,
+      "sidechain": 115.98263,
+      "native": 0.14299,
+      "augmented": 0.14299,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "370": {
+      "position": 370,
+      "aa": "H",
+      "auth": "346",
+      "label": "346",
+      "rsasa": 0.145856,
+      "sidechain": 32.67184,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "372": {
+      "position": 372,
+      "aa": "L",
+      "auth": "348",
+      "label": "348",
+      "rsasa": 0.128924,
+      "sidechain": 25.91369,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "379": {
+      "position": 379,
+      "aa": "D",
+      "auth": "355",
+      "label": "355",
+      "rsasa": 0.16692,
+      "sidechain": 27.49196,
+      "native": 0.214149,
+      "augmented": 0.214149,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "381": {
+      "position": 381,
+      "aa": "F",
+      "auth": "357",
+      "label": "357",
+      "rsasa": 0.734073,
+      "sidechain": 147.17969,
+      "native": 0.003801,
+      "augmented": 0.003801,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "382": {
+      "position": 382,
+      "aa": "T",
+      "auth": "358",
+      "label": "358",
+      "rsasa": 0.480999,
+      "sidechain": 60.20747,
+      "native": 0.573932,
+      "augmented": 0.573932,
+      "primary": false,
+      "alternate": true,
+      "reference_contact": "仅 4KRL",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "36": {
+      "position": 36,
+      "aa": "N",
+      "auth": "12",
+      "label": "12",
+      "rsasa": 0.267911,
+      "sidechain": 46.31804,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "37": {
+      "position": 37,
+      "aa": "K",
+      "auth": "13",
+      "label": "13",
+      "rsasa": 0.347409,
+      "sidechain": 80.2027,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "38": {
+      "position": 38,
+      "aa": "L",
+      "auth": "14",
+      "label": "14",
+      "rsasa": 0.407359,
+      "sidechain": 70.19339,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "39": {
+      "position": 39,
+      "aa": "T",
+      "auth": "15",
+      "label": "15",
+      "rsasa": 0.438904,
+      "sidechain": 67.84853,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "40": {
+      "position": 40,
+      "aa": "Q",
+      "auth": "16",
+      "label": "16",
+      "rsasa": 0.336012,
+      "sidechain": 50.50056,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "41": {
+      "position": 41,
+      "aa": "L",
+      "auth": "17",
+      "label": "17",
+      "rsasa": 0.302908,
+      "sidechain": 55.34963,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "42": {
+      "position": 42,
+      "aa": "G",
+      "auth": "18",
+      "label": "18",
+      "rsasa": 0.48272,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "46": {
+      "position": 46,
+      "aa": "D",
+      "auth": "22",
+      "label": "22",
+      "rsasa": 0.347842,
+      "sidechain": 64.50849,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "53": {
+      "position": 53,
+      "aa": "R",
+      "auth": "29",
+      "label": "29",
+      "rsasa": 0.597348,
+      "sidechain": 128.18549,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "69": {
+      "position": 69,
+      "aa": "Y",
+      "auth": "45",
+      "label": "45",
+      "rsasa": 0.158843,
+      "sidechain": 40.43649,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "92": {
+      "position": 92,
+      "aa": "A",
+      "auth": "68",
+      "label": "68",
+      "rsasa": 0.017333,
+      "sidechain": 2.01271,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "93": {
+      "position": 93,
+      "aa": "L",
+      "auth": "69",
+      "label": "69",
+      "rsasa": 0.280464,
+      "sidechain": 50.56943,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "113": {
+      "position": 113,
+      "aa": "Y",
+      "auth": "89",
+      "label": "89",
+      "rsasa": 0.090319,
+      "sidechain": 9.54921,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "114": {
+      "position": 114,
+      "aa": "E",
+      "auth": "90",
+      "label": "90",
+      "rsasa": 0.400529,
+      "sidechain": 85.04106,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "122": {
+      "position": 122,
+      "aa": "L",
+      "auth": "98",
+      "label": "98",
+      "rsasa": 0.091232,
+      "sidechain": 18.11442,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "123": {
+      "position": 123,
+      "aa": "S",
+      "auth": "99",
+      "label": "99",
+      "rsasa": 0.207109,
+      "sidechain": 32.10195,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "125": {
+      "position": 125,
+      "aa": "Y",
+      "auth": "101",
+      "label": "101",
+      "rsasa": 0.378019,
+      "sidechain": 88.48111,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "332": {
+      "position": 332,
+      "aa": "P",
+      "auth": "308",
+      "label": "308",
+      "rsasa": 0.399601,
+      "sidechain": 48.80831,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": null,
+      "reference_contact": "两份足迹之外",
+      "missingReasons": {
+        "alternate": "缺坐标"
+      },
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "390": {
+      "position": 390,
+      "aa": "Q",
+      "auth": "366",
+      "label": "366",
+      "rsasa": 0.562805,
+      "sidechain": 113.86576,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "393": {
+      "position": 393,
+      "aa": "D",
+      "auth": "369",
+      "label": "369",
+      "rsasa": 0.340925,
+      "sidechain": 54.24407,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "396": {
+      "position": 396,
+      "aa": "K",
+      "auth": "372",
+      "label": "372",
+      "rsasa": 0.257844,
+      "sidechain": 58.53376,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "397": {
+      "position": 397,
+      "aa": "T",
+      "auth": "373",
+      "label": "373",
+      "rsasa": 0.196835,
+      "sidechain": 30.44229,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "399": {
+      "position": 399,
+      "aa": "K",
+      "auth": "375",
+      "label": "375",
+      "rsasa": 0.266865,
+      "sidechain": 62.9801,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "414": {
+      "position": 414,
+      "aa": "R",
+      "auth": "390",
+      "label": "390",
+      "rsasa": 0.323429,
+      "sidechain": 87.41828,
+      "native": 0.253838,
+      "augmented": 0.253838,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "415": {
+      "position": 415,
+      "aa": "T",
+      "auth": "391",
+      "label": "391",
+      "rsasa": 0.440794,
+      "sidechain": 71.32149,
+      "native": 0.129417,
+      "augmented": 0.129417,
+      "primary": false,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "416": {
+      "position": 416,
+      "aa": "D",
+      "auth": "392",
+      "label": "392",
+      "rsasa": 0.132145,
+      "sidechain": 25.50389,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "421": {
+      "position": 421,
+      "aa": "E",
+      "auth": "397",
+      "label": "397",
+      "rsasa": 0.20449,
+      "sidechain": 41.80645,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "422": {
+      "position": 422,
+      "aa": "N",
+      "auth": "398",
+      "label": "398",
+      "rsasa": 0.372099,
+      "sidechain": 69.18255,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "424": {
+      "position": 424,
+      "aa": "E",
+      "auth": "400",
+      "label": "400",
+      "rsasa": 0.429592,
+      "sidechain": 94.20802,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "447": {
+      "position": 447,
+      "aa": "S",
+      "auth": "423",
+      "label": "423",
+      "rsasa": 0.059045,
+      "sidechain": 9.15205,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "451": {
+      "position": 451,
+      "aa": "R",
+      "auth": "427",
+      "label": "427",
+      "rsasa": 0.134896,
+      "sidechain": 22.6753,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "452": {
+      "position": 452,
+      "aa": "S",
+      "auth": "428",
+      "label": "428",
+      "rsasa": 0.205804,
+      "sidechain": 28.51923,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "518": {
+      "position": 518,
+      "aa": "P",
+      "auth": "494",
+      "label": "494",
+      "rsasa": 0.358605,
+      "sidechain": 52.33056,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "519": {
+      "position": 519,
+      "aa": "E",
+      "auth": "495",
+      "label": "495",
+      "rsasa": 0.389535,
+      "sidechain": 86.86638,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "521": {
+      "position": 521,
+      "aa": "R",
+      "auth": "497",
+      "label": "497",
+      "rsasa": 0.401088,
+      "sidechain": 103.20138,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "533": {
+      "position": 533,
+      "aa": "R",
+      "auth": "509",
+      "label": "509",
+      "rsasa": 0.767326,
+      "sidechain": 189.44949,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "534": {
+      "position": 534,
+      "aa": "E",
+      "auth": "510",
+      "label": "510",
+      "rsasa": 0.365598,
+      "sidechain": 80.38925,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "454": {
+      "position": 454,
+      "aa": "K",
+      "auth": "430",
+      "label": "430",
+      "rsasa": 0.525088,
+      "sidechain": 105.97809,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "455": {
+      "position": 455,
+      "aa": "E",
+      "auth": "431",
+      "label": "431",
+      "rsasa": 0.348589,
+      "sidechain": 77.73524,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "457": {
+      "position": 457,
+      "aa": "S",
+      "auth": "433",
+      "label": "433",
+      "rsasa": 0.159363,
+      "sidechain": 22.66394,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "458": {
+      "position": 458,
+      "aa": "D",
+      "auth": "434",
+      "label": "434",
+      "rsasa": 0.269855,
+      "sidechain": 52.08206,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "460": {
+      "position": 460,
+      "aa": "D",
+      "auth": "436",
+      "label": "436",
+      "rsasa": 0.196701,
+      "sidechain": 37.73547,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "472": {
+      "position": 472,
+      "aa": "A",
+      "auth": "448",
+      "label": "448",
+      "rsasa": 0.037164,
+      "sidechain": 2.51589,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "473": {
+      "position": 473,
+      "aa": "N",
+      "auth": "449",
+      "label": "449",
+      "rsasa": 0.314335,
+      "sidechain": 33.54804,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "476": {
+      "position": 476,
+      "aa": "N",
+      "auth": "452",
+      "label": "452",
+      "rsasa": 0.435105,
+      "sidechain": 76.58415,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "477": {
+      "position": 477,
+      "aa": "W",
+      "auth": "453",
+      "label": "453",
+      "rsasa": 0.052849,
+      "sidechain": 12.32787,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "478": {
+      "position": 478,
+      "aa": "K",
+      "auth": "454",
+      "label": "454",
+      "rsasa": 0.67298,
+      "sidechain": 137.44252,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "479": {
+      "position": 479,
+      "aa": "K",
+      "auth": "455",
+      "label": "455",
+      "rsasa": 0.518032,
+      "sidechain": 93.88231,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "480": {
+      "position": 480,
+      "aa": "L",
+      "auth": "456",
+      "label": "456",
+      "rsasa": 0.069248,
+      "sidechain": 12.57946,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "481": {
+      "position": 481,
+      "aa": "F",
+      "auth": "457",
+      "label": "457",
+      "rsasa": 0.109339,
+      "sidechain": 7.0445,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "482": {
+      "position": 482,
+      "aa": "G",
+      "auth": "458",
+      "label": "458",
+      "rsasa": 0.522669,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "483": {
+      "position": 483,
+      "aa": "T",
+      "auth": "459",
+      "label": "459",
+      "rsasa": 0.369489,
+      "sidechain": 47.52199,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "484": {
+      "position": 484,
+      "aa": "S",
+      "auth": "460",
+      "label": "460",
+      "rsasa": 0.769433,
+      "sidechain": 78.64077,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "485": {
+      "position": 485,
+      "aa": "G",
+      "auth": "461",
+      "label": "461",
+      "rsasa": 0.541951,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "486": {
+      "position": 486,
+      "aa": "Q",
+      "auth": "462",
+      "label": "462",
+      "rsasa": 0.074969,
+      "sidechain": 2.76748,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "487": {
+      "position": 487,
+      "aa": "K",
+      "auth": "463",
+      "label": "463",
+      "rsasa": 0.613381,
+      "sidechain": 140.59439,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "488": {
+      "position": 488,
+      "aa": "T",
+      "auth": "464",
+      "label": "464",
+      "rsasa": 0.322733,
+      "sidechain": 17.79864,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "316": {
+      "position": 316,
+      "aa": "Y",
+      "auth": "292",
+      "label": "292",
+      "rsasa": 0.398221,
+      "sidechain": 100.20352,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "318": {
+      "position": 318,
+      "aa": "M",
+      "auth": "294",
+      "label": "294",
+      "rsasa": 0.238276,
+      "sidechain": 42.3039,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "334": {
+      "position": 334,
+      "aa": "R",
+      "auth": "310",
+      "label": "310",
+      "rsasa": 0.640189,
+      "sidechain": 136.5007,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "363": {
+      "position": 363,
+      "aa": "T",
+      "auth": "339",
+      "label": "339",
+      "rsasa": 0.043652,
+      "sidechain": 6.1688,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "364": {
+      "position": 364,
+      "aa": "S",
+      "auth": "340",
+      "label": "340",
+      "rsasa": 0.023957,
+      "sidechain": 3.71337,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "400": {
+      "position": 400,
+      "aa": "E",
+      "auth": "376",
+      "label": "376",
+      "rsasa": 0.143684,
+      "sidechain": 32.04148,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "425": {
+      "position": 425,
+      "aa": "I",
+      "auth": "401",
+      "label": "401",
+      "rsasa": 0.106,
+      "sidechain": 20.8819,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "427": {
+      "position": 427,
+      "aa": "R",
+      "auth": "403",
+      "label": "403",
+      "rsasa": 0.236379,
+      "sidechain": 62.31238,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "429": {
+      "position": 429,
+      "aa": "R",
+      "auth": "405",
+      "label": "405",
+      "rsasa": 0.609566,
+      "sidechain": 135.2275,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "160": {
+      "position": 160,
+      "aa": "E",
+      "auth": "136",
+      "label": "136",
+      "rsasa": 0.536986,
+      "sidechain": 95.55107,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "161": {
+      "position": 161,
+      "aa": "S",
+      "auth": "137",
+      "label": "137",
+      "rsasa": 0.226327,
+      "sidechain": 13.58582,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "162": {
+      "position": 162,
+      "aa": "I",
+      "auth": "138",
+      "label": "138",
+      "rsasa": 0.060054,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "163": {
+      "position": 163,
+      "aa": "Q",
+      "auth": "139",
+      "label": "139",
+      "rsasa": 0.183351,
+      "sidechain": 36.47369,
+      "native": 0.0,
+      "augmented": 0.176725,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "164": {
+      "position": 164,
+      "aa": "W",
+      "auth": "140",
+      "label": "140",
+      "rsasa": 0.084594,
+      "sidechain": 20.46401,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "165": {
+      "position": 165,
+      "aa": "R",
+      "auth": "141",
+      "label": "141",
+      "rsasa": 0.59496,
+      "sidechain": 159.871,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "166": {
+      "position": 166,
+      "aa": "D",
+      "auth": "142",
+      "label": "142",
+      "rsasa": 0.004797,
+      "sidechain": 0.69803,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "173": {
+      "position": 173,
+      "aa": "L",
+      "auth": "149",
+      "label": "149",
+      "rsasa": 0.337224,
+      "sidechain": 47.55036,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "174": {
+      "position": 174,
+      "aa": "S",
+      "auth": "150",
+      "label": "150",
+      "rsasa": 0.602412,
+      "sidechain": 50.67772,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "176": {
+      "position": 176,
+      "aa": "M",
+      "auth": "152",
+      "label": "152",
+      "rsasa": 0.21002,
+      "sidechain": 18.66708,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "177": {
+      "position": 177,
+      "aa": "S",
+      "auth": "153",
+      "label": "153",
+      "rsasa": 0.224367,
+      "sidechain": 31.75779,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "178": {
+      "position": 178,
+      "aa": "M",
+      "auth": "154",
+      "label": "154",
+      "rsasa": 0.303711,
+      "sidechain": 24.40415,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "180": {
+      "position": 180,
+      "aa": "F",
+      "auth": "156",
+      "label": "156",
+      "rsasa": 0.210766,
+      "sidechain": 23.64939,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "196": {
+      "position": 196,
+      "aa": "N",
+      "auth": "172",
+      "label": "172",
+      "rsasa": 0.682967,
+      "sidechain": 81.95953,
+      "native": 0.0,
+      "augmented": 0.411465,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "197": {
+      "position": 197,
+      "aa": "G",
+      "auth": "173",
+      "label": "173",
+      "rsasa": 0.31718,
+      "sidechain": 0.0,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "198": {
+      "position": 198,
+      "aa": "S",
+      "auth": "174",
+      "label": "174",
+      "rsasa": 0.017648,
+      "sidechain": 2.73538,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "212": {
+      "position": 212,
+      "aa": "K",
+      "auth": "188",
+      "label": "188",
+      "rsasa": 0.330459,
+      "sidechain": 63.47902,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "213": {
+      "position": 213,
+      "aa": "I",
+      "auth": "189",
+      "label": "189",
+      "rsasa": 0.41197,
+      "sidechain": 48.55672,
+      "native": 0.0,
+      "augmented": 0.1302,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    "214": {
+      "position": 214,
+      "aa": "I",
+      "auth": "190",
+      "label": "190",
+      "rsasa": 0.216531,
+      "sidechain": 41.00904,
+      "native": 0.0,
+      "augmented": 0.44235,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "215": {
+      "position": 215,
+      "aa": "C",
+      "auth": "191",
+      "label": "191",
+      "rsasa": 0.163116,
+      "sidechain": 3.52225,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": false,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    "216": {
+      "position": 216,
+      "aa": "A",
+      "auth": "192",
+      "label": "192",
+      "rsasa": 0.186951,
+      "sidechain": 12.57946,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "217": {
+      "position": 217,
+      "aa": "Q",
+      "auth": "193",
+      "label": "193",
+      "rsasa": 0.846842,
+      "sidechain": 150.22506,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "219": {
+      "position": 219,
+      "aa": "C",
+      "auth": "195",
+      "label": "195",
+      "rsasa": 0.111918,
+      "sidechain": 1.05584,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "226": {
+      "position": 226,
+      "aa": "K",
+      "auth": "202",
+      "label": "202",
+      "rsasa": 0.576524,
+      "sidechain": 117.48542,
+      "native": 0.0,
+      "augmented": 0.118929,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "241": {
+      "position": 241,
+      "aa": "T",
+      "auth": "217",
+      "label": "217",
+      "rsasa": 0.63173,
+      "sidechain": 81.05582,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "244": {
+      "position": 244,
+      "aa": "R",
+      "auth": "220",
+      "label": "220",
+      "rsasa": 0.580038,
+      "sidechain": 157.92407,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "246": {
+      "position": 246,
+      "aa": "S",
+      "auth": "222",
+      "label": "222",
+      "rsasa": 0.233764,
+      "sidechain": 21.94727,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "255": {
+      "position": 255,
+      "aa": "R",
+      "auth": "231",
+      "label": "231",
+      "rsasa": 0.241895,
+      "sidechain": 65.83286,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": false,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "258": {
+      "position": 258,
+      "aa": "A",
+      "auth": "234",
+      "label": "234",
+      "rsasa": 0.395175,
+      "sidechain": 49.0599,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "531": {
+      "position": 531,
+      "aa": "R",
+      "auth": "507",
+      "label": "507",
+      "rsasa": 0.249067,
+      "sidechain": 59.95677,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": true,
+      "reference_contact": "两份足迹之外",
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "545": {
+      "position": 545,
+      "aa": "E",
+      "auth": "521",
+      "label": "521",
+      "rsasa": 0.732437,
+      "sidechain": 144.38256,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": null,
+      "reference_contact": "两份足迹之外",
+      "missingReasons": {
+        "alternate": "缺坐标"
+      },
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "546": {
+      "position": 546,
+      "aa": "P",
+      "auth": "522",
+      "label": "522",
+      "rsasa": 0.330406,
+      "sidechain": 43.52493,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": null,
+      "reference_contact": "两份足迹之外",
+      "missingReasons": {
+        "alternate": "缺坐标"
+      },
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "557": {
+      "position": 557,
+      "aa": "Q",
+      "auth": "533",
+      "label": "533",
+      "rsasa": 0.517339,
+      "sidechain": 102.49245,
+      "native": 0.0,
+      "augmented": 0.0,
+      "primary": true,
+      "alternate": null,
+      "reference_contact": "两份足迹之外",
+      "missingReasons": {
+        "alternate": "缺坐标"
+      },
+      "probeProfile": {
+        "primary": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "alternate": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "probeRadius": 12,
+  "environmentLabels": [
+    "6ARU",
+    "1IVO"
+  ],
+  "structureLabel": "6ARU · A 链",
+  "probeRadii": [
+    1.4,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "environmentDescriptions": [
+    "主结构，保留受体糖、移去 Fab",
+    "EGF 结合态二聚体对照"
+  ],
+  "tables": {
+    "residues": {
+      "columns": [
+        "6ARU / 4KRL 接触归属"
+      ],
+      "rows": {
+        "373": [
+          "共同接触"
+        ],
+        "374": [
+          "共同接触"
+        ],
+        "377": [
+          "共同接触"
+        ],
+        "406": [
+          "仅 6ARU"
+        ],
+        "408": [
+          "共同接触"
+        ],
+        "432": [
+          "仅 6ARU"
+        ],
+        "433": [
+          "共同接触"
+        ],
+        "435": [
+          "仅 6ARU"
+        ],
+        "436": [
+          "仅 6ARU"
+        ],
+        "439": [
+          "仅 6ARU"
+        ],
+        "441": [
+          "仅 6ARU"
+        ],
+        "442": [
+          "共同接触"
+        ],
+        "462": [
+          "仅 6ARU"
+        ],
+        "464": [
+          "仅 6ARU"
+        ],
+        "465": [
+          "仅 6ARU"
+        ],
+        "467": [
+          "仅 6ARU"
+        ],
+        "489": [
+          "仅 6ARU"
+        ],
+        "490": [
+          "仅 6ARU"
+        ],
+        "491": [
+          "仅 6ARU"
+        ],
+        "492": [
+          "仅 6ARU"
+        ],
+        "493": [
+          "仅 6ARU"
+        ],
+        "495": [
+          "仅 6ARU"
+        ],
+        "496": [
+          "仅 6ARU"
+        ],
+        "497": [
+          "仅 6ARU"
+        ],
+        "349": [
+          "仅 4KRL"
+        ],
+        "370": [
+          "仅 4KRL"
+        ],
+        "372": [
+          "仅 4KRL"
+        ],
+        "379": [
+          "仅 4KRL"
+        ],
+        "381": [
+          "仅 4KRL"
+        ],
+        "382": [
+          "仅 4KRL"
+        ],
+        "36": [
+          "两份足迹之外"
+        ],
+        "37": [
+          "两份足迹之外"
+        ],
+        "38": [
+          "两份足迹之外"
+        ],
+        "39": [
+          "两份足迹之外"
+        ],
+        "40": [
+          "两份足迹之外"
+        ],
+        "41": [
+          "两份足迹之外"
+        ],
+        "42": [
+          "两份足迹之外"
+        ],
+        "46": [
+          "两份足迹之外"
+        ],
+        "53": [
+          "两份足迹之外"
+        ],
+        "69": [
+          "两份足迹之外"
+        ],
+        "92": [
+          "两份足迹之外"
+        ],
+        "93": [
+          "两份足迹之外"
+        ],
+        "113": [
+          "两份足迹之外"
+        ],
+        "114": [
+          "两份足迹之外"
+        ],
+        "122": [
+          "两份足迹之外"
+        ],
+        "123": [
+          "两份足迹之外"
+        ],
+        "125": [
+          "两份足迹之外"
+        ],
+        "332": [
+          "两份足迹之外"
+        ],
+        "390": [
+          "两份足迹之外"
+        ],
+        "393": [
+          "两份足迹之外"
+        ],
+        "396": [
+          "两份足迹之外"
+        ],
+        "397": [
+          "两份足迹之外"
+        ],
+        "399": [
+          "两份足迹之外"
+        ],
+        "414": [
+          "两份足迹之外"
+        ],
+        "415": [
+          "两份足迹之外"
+        ],
+        "416": [
+          "两份足迹之外"
+        ],
+        "421": [
+          "两份足迹之外"
+        ],
+        "422": [
+          "两份足迹之外"
+        ],
+        "424": [
+          "两份足迹之外"
+        ],
+        "447": [
+          "两份足迹之外"
+        ],
+        "451": [
+          "两份足迹之外"
+        ],
+        "452": [
+          "两份足迹之外"
+        ],
+        "518": [
+          "两份足迹之外"
+        ],
+        "519": [
+          "两份足迹之外"
+        ],
+        "521": [
+          "两份足迹之外"
+        ],
+        "533": [
+          "两份足迹之外"
+        ],
+        "534": [
+          "两份足迹之外"
+        ],
+        "454": [
+          "两份足迹之外"
+        ],
+        "455": [
+          "两份足迹之外"
+        ],
+        "457": [
+          "两份足迹之外"
+        ],
+        "458": [
+          "两份足迹之外"
+        ],
+        "460": [
+          "两份足迹之外"
+        ],
+        "472": [
+          "两份足迹之外"
+        ],
+        "473": [
+          "两份足迹之外"
+        ],
+        "476": [
+          "两份足迹之外"
+        ],
+        "477": [
+          "两份足迹之外"
+        ],
+        "478": [
+          "两份足迹之外"
+        ],
+        "479": [
+          "两份足迹之外"
+        ],
+        "480": [
+          "两份足迹之外"
+        ],
+        "481": [
+          "两份足迹之外"
+        ],
+        "482": [
+          "两份足迹之外"
+        ],
+        "483": [
+          "两份足迹之外"
+        ],
+        "484": [
+          "两份足迹之外"
+        ],
+        "485": [
+          "两份足迹之外"
+        ],
+        "486": [
+          "两份足迹之外"
+        ],
+        "487": [
+          "两份足迹之外"
+        ],
+        "488": [
+          "两份足迹之外"
+        ],
+        "316": [
+          "两份足迹之外"
+        ],
+        "318": [
+          "两份足迹之外"
+        ],
+        "334": [
+          "两份足迹之外"
+        ],
+        "363": [
+          "两份足迹之外"
+        ],
+        "364": [
+          "两份足迹之外"
+        ],
+        "400": [
+          "两份足迹之外"
+        ],
+        "425": [
+          "两份足迹之外"
+        ],
+        "427": [
+          "两份足迹之外"
+        ],
+        "429": [
+          "两份足迹之外"
+        ],
+        "160": [
+          "两份足迹之外"
+        ],
+        "161": [
+          "两份足迹之外"
+        ],
+        "162": [
+          "两份足迹之外"
+        ],
+        "163": [
+          "两份足迹之外"
+        ],
+        "164": [
+          "两份足迹之外"
+        ],
+        "165": [
+          "两份足迹之外"
+        ],
+        "166": [
+          "两份足迹之外"
+        ],
+        "173": [
+          "两份足迹之外"
+        ],
+        "174": [
+          "两份足迹之外"
+        ],
+        "176": [
+          "两份足迹之外"
+        ],
+        "177": [
+          "两份足迹之外"
+        ],
+        "178": [
+          "两份足迹之外"
+        ],
+        "180": [
+          "两份足迹之外"
+        ],
+        "196": [
+          "两份足迹之外"
+        ],
+        "197": [
+          "两份足迹之外"
+        ],
+        "198": [
+          "两份足迹之外"
+        ],
+        "212": [
+          "两份足迹之外"
+        ],
+        "213": [
+          "两份足迹之外"
+        ],
+        "214": [
+          "两份足迹之外"
+        ],
+        "215": [
+          "两份足迹之外"
+        ],
+        "216": [
+          "两份足迹之外"
+        ],
+        "217": [
+          "两份足迹之外"
+        ],
+        "219": [
+          "两份足迹之外"
+        ],
+        "226": [
+          "两份足迹之外"
+        ],
+        "241": [
+          "两份足迹之外"
+        ],
+        "244": [
+          "两份足迹之外"
+        ],
+        "246": [
+          "两份足迹之外"
+        ],
+        "255": [
+          "两份足迹之外"
+        ],
+        "258": [
+          "两份足迹之外"
+        ],
+        "531": [
+          "两份足迹之外"
+        ],
+        "545": [
+          "两份足迹之外"
+        ],
+        "546": [
+          "两份足迹之外"
+        ],
+        "557": [
+          "两份足迹之外"
+        ]
+      },
+      "note": "rSASA 与遮蔽率以百分比显示。探针列列出实测可接近的半径。"
+    }
+  },
+  "method": "6ARU 使用晶体非对称单元中 A 链与突变体 Fab 的接触面，4KRL 使用受体与 7D12 的接触面。两者分别取距结合伙伴任一重原子 ≤ 4.5 Å 的全部受体残基，统一映射到 UniProt，再求交集和差集。Matuzumab 与 EgA1 使用同一阈值。EgB4 取 7OM4 模型中距 VHH 重原子 6 Å 内的受体位点，用于定位区域。候选 3 从 1IVO 受体 A 链与 EGF C 链的 4.5 Å 重原子接触清单中取 I 域。候选 4 在 6ARU 的外侧水可及表面沿网格边扫描 529 个残基中心，每个中心取 10、14、18 Å 三种沿表面的距离，共 1,587 个局部窗口。每个窗口保留在网格上贡献至少 4 Å² 的残基。14 Å 组有 80 个窗口兼有 4KRL 或 4KRO 接触位点、且超过半数位点位于本轮六份足迹之外。在这组里，E421 窗口的非参考位点侧链在补充糖模型下保留的局部网格面积最大。再比较糖模型、两结构共有坐标与邻域大小的影响后纳入本轮。沿表面的窗口距离仅用于圈定区域。12 Å 球属于早期 3v1、4v1 使用的取样方法。 用 0.6 Å 网格复核后，E421 区域与原网格的 20 位中有 17 位相同，两个定位种子均保留。"
+}

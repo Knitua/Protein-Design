@@ -1,0 +1,85 @@
+{
+  "candidate_count": 556,
+  "sequence_sha256": "eda0451b9e929f880c250ca05ad617503ac04dcd09d3d3f4394cc2579084d2f7",
+  "per_framework": {
+    "EGFR_A__VHH_caplacizumab": 153,
+    "EGFR_A__VHH_ozoralizumab": 136,
+    "EGFR_A__VHH_vobarilizumab": 134,
+    "EGFR_A__h-NbBCII10": 133
+  },
+  "target_msa_sha256": "f1bc383a2ce5a26f36b4e31b6eb503da01a002d9397487d6da486cbecb75e3fd",
+  "cpu_inputs_verified": [
+    {
+      "candidate": "EGFR_A__VHH_caplacizumab_rep0",
+      "chain_lengths": [
+        621,
+        121
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        742
+      ]
+    },
+    {
+      "candidate": "EGFR_A__VHH_ozoralizumab_rep0",
+      "chain_lengths": [
+        621,
+        121
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        742
+      ]
+    },
+    {
+      "candidate": "EGFR_A__VHH_vobarilizumab_rep0",
+      "chain_lengths": [
+        621,
+        125
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        746
+      ]
+    },
+    {
+      "candidate": "EGFR_A__h-NbBCII10_rep1",
+      "chain_lengths": [
+        621,
+        121
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        742
+      ]
+    },
+    {
+      "candidate": "EGFR_A__VHH_caplacizumab_rep19",
+      "chain_lengths": [
+        621,
+        117
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        738
+      ]
+    },
+    {
+      "candidate": "EGFR_A__VHH_caplacizumab_rep50",
+      "chain_lengths": [
+        621,
+        127
+      ],
+      "msa_tensor": [
+        1,
+        4883,
+        748
+      ]
+    }
+  ]
+}

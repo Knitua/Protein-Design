@@ -1,0 +1,91 @@
+{
+  "accession": "P00533",
+  "radii_A": [
+    1.4,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "grid_A": 1.0,
+  "contact_tolerance_A": 1.7320508075688772,
+  "default_radius_A": 12.0,
+  "connectivity": 6,
+  "radii_by_element_A": {
+    "N": 1.55,
+    "C": 1.7,
+    "O": 1.52,
+    "S": 1.8
+  },
+  "versions": {
+    "Bio": "1.88",
+    "SciPy": "1.18.1",
+    "NumPy": "2.5.5"
+  },
+  "input_sha256": {
+    "aligned/6ARU_ASU_aligned.cif": "12cc4de557b88e95691184f69ba215838020ebcb51950af8faebbbc96fb1e838",
+    "references/1IVO.cif": "94f12100ac93956c99cec9d71d6662d80612cbe452b730069ad0f3b28ad01705",
+    "materials/P00533.json": "c7d320b0eed723b77b2fe2e023a5ee4bf0265f8c9deeb03a249703ffbea443dc"
+  },
+  "primary": "6ARU_ASU",
+  "comparison": "1IVO_BA1",
+  "contexts": [
+    {
+      "id": "6ARU_ASU",
+      "target_label_chain": "A",
+      "blocking_groups": [
+        {
+          "name": "已解析糖链",
+          "chains": [
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "color": "#318475"
+        }
+      ],
+      "measured_heavy_atoms": 4686,
+      "blocking_heavy_atoms": 4836
+    },
+    {
+      "id": "1IVO_BA1",
+      "target_label_chain": "A",
+      "blocking_groups": [
+        {
+          "name": "第二份受体",
+          "chains": [
+            "B"
+          ],
+          "color": "#aeb8c6"
+        },
+        {
+          "name": "EGF",
+          "chains": [
+            "C",
+            "D"
+          ],
+          "color": "#b47647"
+        },
+        {
+          "name": "已解析糖链",
+          "chains": [
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "color": "#318475"
+        }
+      ],
+      "measured_heavy_atoms": 3845,
+      "blocking_heavy_atoms": 8640
+    }
+  ]
+}

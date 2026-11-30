@@ -1,0 +1,86 @@
+[
+  {
+    "input": "EGFR_A__VHH_caplacizumab",
+    "region": "A",
+    "scaffold": "VHH_caplacizumab",
+    "seeds": [
+      [
+        74,
+        "GLN",
+        "NE2"
+      ],
+      [
+        99,
+        "HIS",
+        "NE2"
+      ]
+    ],
+    "crop_sha256": "119aa8a66f8e3c9dddb7237164cfbfb87d26c2d07e7302bf991820adc69164ac",
+    "template": "mzb1_7AAH__VHH_caplacizumab_cdr123.cif.zst",
+    "template_sha256": "e2c3ed5057c4a0820a3d56edb00aa3d2da62567f4d34836561d9ac145bf68ff8",
+    "sha256": "c93bb30e675398c1dde26ffdd7232b82693058f97282d8250d790e663606175a"
+  },
+  {
+    "input": "EGFR_A__VHH_ozoralizumab",
+    "region": "A",
+    "scaffold": "VHH_ozoralizumab",
+    "seeds": [
+      [
+        74,
+        "GLN",
+        "NE2"
+      ],
+      [
+        99,
+        "HIS",
+        "NE2"
+      ]
+    ],
+    "crop_sha256": "119aa8a66f8e3c9dddb7237164cfbfb87d26c2d07e7302bf991820adc69164ac",
+    "template": "mzb1_7AAH__VHH_ozoralizumab_cdr123.cif.zst",
+    "template_sha256": "5790383600b09be030690ba0032b41b963c6f26156bdf086a1e8517171ace9f6",
+    "sha256": "add7543426c56328bbac9fef81ab7e79667e4e608099400a6e9d6b8ff60f3a57"
+  },
+  {
+    "input": "EGFR_A__VHH_vobarilizumab",
+    "region": "A",
+    "scaffold": "VHH_vobarilizumab",
+    "seeds": [
+      [
+        74,
+        "GLN",
+        "NE2"
+      ],
+      [
+        99,
+        "HIS",
+        "NE2"
+      ]
+    ],
+    "crop_sha256": "119aa8a66f8e3c9dddb7237164cfbfb87d26c2d07e7302bf991820adc69164ac",
+    "template": "mzb1_7AAH__VHH_vobarilizumab_cdr123.cif.zst",
+    "template_sha256": "27775002a2294fe2e5f71e9eaf780edc120d950c70ed075d7920702803390af0",
+    "sha256": "91e3c2a152b6cd80e48a788bba3347bec18090b03c0836be3a11c205ae243bce"
+  },
+  {
+    "input": "EGFR_A__h-NbBCII10",
+    "region": "A",
+    "scaffold": "h-NbBCII10",
+    "seeds": [
+      [
+        74,
+        "GLN",
+        "NE2"
+      ],
+      [
+        99,
+        "HIS",
+        "NE2"
+      ]
+    ],
+    "crop_sha256": "119aa8a66f8e3c9dddb7237164cfbfb87d26c2d07e7302bf991820adc69164ac",
+    "template": "mzb1_7AAH__h-NbBCII10_cdr123.cif.zst",
+    "template_sha256": "565d6f18de60485f9917e0958dea66bad1657da93dbbc5532190e00f282a1ab4",
+    "sha256": "90faba710909f909f3ec90189fa2cbed96ce9ebe93927021dac562fd4e307764"
+  }
+]
